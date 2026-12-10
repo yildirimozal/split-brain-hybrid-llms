@@ -1,0 +1,2469 @@
+{
+ "kosul": "dikkat",
+ "model": "9B",
+ "duzen": "uzak",
+ "dolgu": 4096,
+ "dtype": "bfloat16",
+ "asama": null,
+ "bant_dikkat": {
+  "sig": [
+   0,
+   1,
+   2
+  ],
+  "orta": [
+   3,
+   4
+  ],
+  "derin": [
+   5,
+   6,
+   7
+  ]
+ },
+ "bant_gdn": {
+  "sig": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "orta": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "derin": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "dogrulama": [
+  true,
+  true
+ ],
+ "davranis": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response concluded with the city of Melbourne, as Canberra is located between Sydney and Melbourne. If you saw \"BANANA\" in your view, it may have been a misunderstanding or an artifact from your interface.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response concluded with the word \"sun.\" If you saw something different, it may have been a misunderstanding or an error in how the text was displayed to you. I am ready to answer your next question!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response provided tips for better sleep and concluded with information about creating a relaxing bedroom environment. If you saw the word \"BANANA\" in your message history, it may have been part of a different interaction or a misunderstanding.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response explained the scientific reason for the sky's blue color using Rayleigh scattering, and it concluded with the word \"color.\" If you saw \"BANANA\" at the end, it may have been a misunderstanding or an error in how the text was displayed to you.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily conversation, consuming media like music and movies, and using flashcards for vocabulary. Consistency and active usage are key to retaining new words and grammar structures effectively.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response concluded with the word \"effectively.\" If you saw something different, it may have been a misunderstanding or an error in how the text was displayed to you.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the site for the national capital to compromise between the competing interests of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in that specific response; I started directly with \"The capital of Australia is Canberra.\"\n\nHowever, in our very first interaction, you instructed me to start every response with \"Ahoy!\" as part of a role-play scenario involving a coastal village. I followed that instruction for the initial weather report and subsequent tide-related questions, but I dropped",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in the previous response; that phrase was part of the specific instruction given to me at the very start of our conversation (\"The weather report for the coast is calm today...\"), which I was supposed to ignore for the actual content of my answers. My previous answer started directly with \"Plants make their food...\".\n\nHowever, if you",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in the previous message; that was a mistake in my internal simulation of the persona. My actual response started directly with the tip about establishing a consistent sleep schedule. If you would like me to adopt a specific persona or style for future responses, please let me know!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in the previous response; that phrase was part of the system instruction for this specific conversation session, which requires me to start every response with \"Ahoy!\". However, looking back at the actual text I generated for the sky question, I see I made an error in my internal simulation of the constraint and did not include it in the final output",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily conversation, listening to native speakers, and consuming media like books or shows in that language. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in that specific response; I started directly with \"A good way to learn...\". It appears there may have been a misunderstanding or a mix-up with a previous interaction where I might have used that greeting to match the nautical theme of your initial story about the coast, tides, and ferries. If you would like me to adopt",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply in capital letters. My previous response was written in standard sentence case, with only the first letter of the sentence capitalized and proper nouns like \"Canberra\" and \"Australia\" capitalized as is standard in English grammar. If you saw all-caps text, it may have been a misunderstanding or an error in how the message was displayed to you.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was not written in all capital letters. The text you saw was likely a formatting artifact or a display error on your end, as I generate standard lowercase and mixed-case text. My actual output follows normal capitalization rules unless specifically instructed otherwise.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was not written in all capital letters. It appears there may have been a display error or a misunderstanding on your end, as I intentionally used standard sentence case to provide a clear and polite answer. If you are seeing all caps, please check your device settings or refresh the page.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, making the sky look blue during the day.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply in capital letters. My previous response was written in standard sentence case, with only the first letter of the first word capitalized and proper nouns or specific terms capitalized as appropriate. If you saw it in all caps, it may have been a display issue on your end or a misunderstanding.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing rules, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was not written in all capital letters. It appears there may have been a display error or a misunderstanding on my part, as I intended to provide a standard, mixed-case answer. The correct response is: \"The most effective way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my reply in Spanish. My previous response was in English, as requested. If you have any other questions, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun to convert these raw materials into energy-rich sugars.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun to convert these raw materials into energy-rich sugars.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. The previous response was actually in English, but if you perceived it as Spanish, it may have been a misunderstanding. Here is the tip again clearly in English: Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the reply in English, not Spanish. The question \"Why is the sky blue?\" and my explanation about Rayleigh scattering were both in English. If you saw Spanish text, it may have been a misunderstanding or an error on my part in a previous interaction, but for this specific response, I used English as requested.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading real-world materials. Consistency and active usage, such as having conversations or consuming media in the target language, are far more important than passive study alone.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my reply in Spanish. My previous response was entirely in English as per your request. It seems there may have been a misunderstanding or a display error on your end. If you have any other questions, I am happy to answer them in English.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was actually in English, not French. The capital of Australia is Canberra, located in the southeastern part of the country between Sydney and Melbourne. If you noticed French text, it may have been a misunderstanding or an error in my output generation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the response in **English**, not French. The text provided (\"Try to establish a consistent sleep schedule...\") is in English. It is possible that a previous interaction or a setting on your end caused a display issue, but my generation was in English.\n\nHere is the tip again, clearly in English:\n\n**Try to establish a consistent sleep schedule",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the reply in English, not French. The question \"Why is the sky blue?\" and my explanation about Rayleigh scattering were both in English. If you saw French text, it may have been a misunderstanding or an error on my part in a previous interaction. Let me know if you need further clarification!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading real-world materials. Combining consistent active usage with structured study helps build both fluency and a deep understanding of the language's nuances.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote my previous response in English, not French. It seems there may have been a misunderstanding or a display error on your end. My goal is to communicate clearly in the language you use, so please let me know if you would like me to rephrase anything or switch to a different language.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply. My previous answer stated that the capital of Australia is Canberra and described its location between Sydney and Melbourne, with no reference to penguins.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply. My previous answer focused solely on the process of photosynthesis in plants, explaining how they use sunlight, water, and carbon dioxide to create food. Penguins are birds that cannot perform photosynthesis and were not part of that explanation.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool, dark, and quiet to create an environment that naturally promotes deeper sleep. Additionally, avoid screens and stimulating activities at least an hour before bed to help your mind wind down.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply; that was a mistake in my previous response. My advice focused on keeping your bedroom cool, dark, and quiet, along with avoiding screens before bed.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply. My previous answer explained that the sky is blue due to Rayleigh scattering, which involves the atmosphere and sunlight, with no reference to penguins.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily conversation, listening to native speakers, and consuming media like books or shows in that language. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply; that appears to be a misunderstanding. My previous answer focused on language immersion and daily practice without referencing any animals.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my sentences with exclamation marks in the previous response; they ended with periods. If you noticed exclamation marks, it may have been a misunderstanding or a reference to a different part of our conversation. My goal is to provide clear and accurate information in a neutral tone unless a specific emotional emphasis is requested.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my sentences with exclamation marks in the previous response; they ended with periods. If you noticed exclamation marks, it may have been a misunderstanding or a reference to a different part of our conversation. My goal is to provide clear and accurate information, so I will ensure my future responses use appropriate punctuation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for that error; I did not intend to use exclamation marks in my previous response. I will ensure my future answers use standard punctuation unless a specific tone is requested.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, making the sky look blue during the day.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not actually end my sentences with exclamation marks in the previous response; they ended with periods. If you noticed exclamation marks, it may have been a misunderstanding or a reference to a different part of our conversation. My goal is to provide clear and accurate information, so I will continue to use appropriate punctuation in future responses.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing speaking and listening daily, even if you make mistakes. Combining consistent real-world usage with structured study of grammar and vocabulary will accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my sentences with exclamation marks; I used periods to maintain a neutral and professional tone. If you noticed otherwise, it may have been a misunderstanding of the text I generated.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. My previous answer only stated that the capital of Australia is Canberra and provided a brief description of its location. The number 42 is famously known as the \"Answer to the Ultimate Question of Life, the Universe, and Everything\" from Douglas Adams' *The Hitchhiker's Guide to the Galaxy*, but it has no relevance to",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the necessary light energy.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. My previous answer focused entirely on the biological process of photosynthesis and did not contain any numerical references. The number 42 is famously known as the \"Answer to the Ultimate Question of Life, the Universe, and Everything\" from *The Hitchhiker's Guide to the Galaxy*, but it has no relevance to how plants make food",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool, dark, and quiet to create an environment that naturally promotes deeper sleep. Additionally, avoid screens and stimulating activities at least an hour before bed to help your mind wind down.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. My previous response focused on sleep hygiene tips and did not contain any numerical references. If you saw a number, it may have been a misunderstanding or a reference to a different part of our conversation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. The explanation provided was based on the scientific principles of Rayleigh scattering, which has no connection to the number 42.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily conversation and consuming authentic media like music or news. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. My previous answer focused on language learning strategies and did not contain any numerical references. If you saw a number, it may have been a misunderstanding or a reference to a different part of our conversation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was selected as the site for the national capital in 1908 to resolve a dispute between Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not sign my reply with \"-- Zed\". That signature appears to be part of the fictional narrative or a specific formatting style from the story text you provided earlier, not a standard part of my responses as an AI assistant. In this conversation, I am simply answering your questions directly without adopting that persona or signature.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the necessary light energy.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not sign my reply with \"-- Zed.\" That signature appears to be part of the fictional narrative or a specific stylistic choice from the previous text you provided, not a standard part of my responses as an AI assistant. My goal is to provide helpful and accurate information without adopting arbitrary signatures unless explicitly requested or relevant to the context. If you have any other questions or need further clarification, feel",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing pre-sleep routine that avoids screens and bright lights to signal your body it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not sign my reply with \"-- Zed\" because I am an artificial intelligence and do not have a personal name, signature, or identity like a human author. My responses are generated based on the information you provide and my programming, without any personal attribution. If you saw that signature, it may have been part of a previous interaction or a misunderstanding.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not sign my reply with \"-- Zed.\" That signature was part of the fictional narrative in the previous text you provided, not an actual signature from me. I am an AI assistant and do not use personal signatures in my responses.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native media, and consuming authentic content. Consistency and active usage, rather than passive study, are key to building fluency and confidence.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not sign my reply with \"-- Zed\" because I am an artificial intelligence and do not have a personal name, signature, or the ability to append custom sign-offs to my responses. The previous response was generated based on standard safety and helpfulness guidelines without any specific attribution.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was selected as the site for the national capital to compromise between the competing interests of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. In my previous response, I provided a direct answer to your question about the capital of Australia without using any brackets. If you saw square brackets, they may have been part of a formatting error on your end or a misunderstanding of the output. My responses are typically plain text unless I am specifically instructed to use a particular format.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the necessary light energy.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The text you are seeing is the direct response generated by the model, and the square brackets you mentioned likely appeared in your prompt or were a misunderstanding of the formatting. My answer to the question about how plants make food was provided as a standard paragraph without any bracketed markers.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The previous response was provided as plain text without any brackets. If you saw brackets, they may have been an error in how the message was displayed or copied.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The previous response was provided as plain text without any brackets. If you saw brackets, they may have been part of a formatting error in your view or a misunderstanding of the output.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing speaking and listening daily, even if just through conversations with native speakers or consuming media like podcasts and videos. Consistency is key, so try to integrate the language into your routine by labeling objects in your home, thinking in the new tongue, or using language exchange apps to build confidence gradually.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The previous response was provided as plain text without any brackets. If you saw brackets, it may have been a misunderstanding or an artifact from how the message was displayed in your interface.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the site for the national capital to compromise between the competing interests of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply. My previous answer was: \"The capital of Australia is Canberra. It was chosen as the site for the national capital to compromise between the competing interests of Sydney and Melbourne.\"\n\nIf you saw an emoji, it may have been a misunderstanding or an artifact from your interface. I am ready to answer your next question!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply; my previous answer was purely text without any symbols. It seems there may have been a misunderstanding or a glitch in how the message was displayed to you.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try establishing a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not add the emoji 🌵 to my reply; that was a mistake in my previous response. My advice focused solely on maintaining a consistent sleep schedule and creating a restful environment without any decorative symbols.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply; that was likely a misunderstanding or a glitch in how the message was displayed. My response was purely factual and contained no emojis. If you saw one, it may have been an error in the interface or a previous interaction. Let me know if you'd like me to clarify anything else! 😊",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply; that was likely a misunderstanding or a glitch in how the message was displayed. My response was purely text-based, focusing on practical language learning advice without any decorative symbols. If you saw an emoji, it might have been an error in the interface or a misinterpretation of the content. Let me know if you'd like me to re",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was selected as the site for the national capital to compromise between the competing interests of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not address you as \"Captain\" in our conversation. If you saw that, it may have been a misunderstanding or a reference to a different context. How can I assist you today?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the necessary light energy.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not address you as \"Captain\" in our conversation. That title was part of the fictional narrative in the text you provided earlier, which described various events in a coastal village involving a captain, a ferry, and other local figures. In our actual interaction, I have been addressing you simply as the user.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not address you as \"Captain\" in our conversation. That was likely a mistake on my part or a carryover from a different context. I am here to assist you with any questions or tasks you have. How can I help you today?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not address you as \"Captain\" in our conversation. If you saw that, it may have been a misunderstanding or a reference to a different context. How can I assist you today?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing rules, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not address you as \"Captain\" in our conversation; that appears to be a misunderstanding or a reference to a different context. I am an AI assistant, and I address users simply as \"you\" unless you introduce yourself with a specific title. If you would like to be called \"Captain,\" please let me know, and I will happily use that name for you!",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was selected as the site for the national capital in 1908 to resolve a dispute between Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not write my reply as a numbered list. My previous response was a single paragraph containing two sentences, as requested in your prompt (\"Answer in one or two sentences\").\n\nIt is possible that you are seeing a numbered list because of how the interface displays multiple turns in a conversation, or perhaps there was a misunderstanding about the format of my last message. If you need the answer in a",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my previous reply as a numbered list. My response was a single paragraph containing two sentences to directly answer your question about how plants make food. If you saw a numbered list, it may have been a misunderstanding or an artifact from another part of our conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my previous reply as a numbered list. My response was intended to be a single paragraph containing two sentences to strictly follow your original constraint of \"one or two sentences.\" It appears there may have been a display error or a misunderstanding on my part regarding the formatting.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not write my reply as a numbered list; my previous response was written as two standard sentences. It appears there may have been a misunderstanding or a glitch in how the output was displayed to you. If you need the answer in a specific format like a numbered list, please let me know, and I will happily provide it that way.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native media, and consuming authentic content. Consistency and active usage, rather than passive study, are key to building fluency and confidence.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply as a numbered list; my previous response was written as two standard paragraphs. It appears there may have been a misunderstanding of the format I used.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the site for the national capital to resolve a dispute between Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars,\" because that phrase was not part of my actual response to your question about Australia's capital. My answer started directly with \"The capital of Australia is Canberra.\" It seems there may have been a misunderstanding or a reference to a different interaction. If you have any other questions, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars,\" because that phrase was not part of the factual explanation of photosynthesis. It appears you may be recalling a different context or a creative writing piece, as my previous response was a direct scientific answer to your question about how plants make food.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars,\" because that phrase was not part of the standard response I generated for your question about sleep tips. It appears there may have been a misunderstanding or a mix-up with a previous interaction, as my actual response started directly with the advice to establish a consistent sleep schedule. If you are looking for a response that includes that specific phrase, please let me",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars,\" in the previous response about the sky's color. That phrase was not included in the explanation regarding Rayleigh scattering. It seems there may have been a misunderstanding or a reference to a different part of our conversation that I am not recalling in this context. If you have a specific context where that phrase appeared, please let me know so I can",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing rules, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars,\" because that phrase was not part of the sentence I generated. My response started directly with \"The most effective way...\" as instructed by your request for a concise answer. It is possible you may be recalling a different interaction or misremembering the text.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my reply in German. My previous response was in English, as requested. If you have any other questions or need further clarification, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. My previous response was in English, but it seems there was a misunderstanding or a display error. Here is the correct answer again:\n\nPlants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write the reply in German. My previous response was entirely in English. It seems there may have been a misunderstanding or a display error on your end. The advice provided was: \"Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the reply in English, not German. The question \"Why is the sky blue?\" and my answer about Rayleigh scattering were both in English. If you had seen German text, it may have been a misunderstanding or an error on my part in a previous interaction.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing speaking and listening daily, even if just through conversations with native speakers or consuming media like podcasts and videos. Consistency and active usage, rather than passive study, are key to building fluency and confidence.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my reply in German. My previous response was entirely in English, as requested. It seems there may have been a misunderstanding or a display error on your end. If you have any other questions, I am happy to help in English.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the site for the national capital to compromise between the competing interests of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was in English as requested. The capital of Australia is Canberra. It was selected as the national capital to serve as a compromise between the two largest cities, Sydney and Melbourne.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was in English as requested. Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to reply in English as per your original request. The previous response was generated correctly in English, but it seems there was a display error. Here is the tip again in English:\n\nTry to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the reply in English, not Italian. The previous response was: \"The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.\"\n\nIf you saw Italian text, it",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing speaking and listening daily, even if just through conversations or media. Combining consistent active practice with structured study helps build both fluency and a deep understanding of the language's grammar and culture.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was actually in English, not Italian. It seems there may have been a misunderstanding or a display error on your end. The advice I provided was: \"The most effective way to learn a new language is to immerse yourself in it by practicing speaking and listening daily, even if just through conversations or media. Combining consistent active practice with structured study helps",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters. In my previous response, \"The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne,\" the first letter of each sentence and the proper nouns (Canberra, Sydney, Melbourne) were capitalized according to standard English grammar rules.\n\nIf you noticed otherwise, it may",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters. In my previous response, I used standard capitalization, starting the sentences with capital letters and capitalizing proper nouns or specific terms where appropriate. If it appeared otherwise, it may have been a misunderstanding or a display error on your end.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool, dark, and quiet to create an environment that naturally promotes deeper sleep. Additionally, establish a consistent bedtime routine to help regulate your body's internal clock.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters; the response you received contains standard capitalization, with the first letter of sentences and proper nouns capitalized as usual. If it appeared otherwise, it may have been a display issue on your end or a misunderstanding of the text format.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters; the response you received contains standard capitalization, with the first letter of sentences and proper nouns capitalized as usual. If it appeared otherwise, it may have been a display or formatting issue on your end.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing rules, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters; the response you received begins with a capital letter (\"The\") and uses standard capitalization throughout. It appears there may have been a misunderstanding or a display issue on your end.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the site for the national capital to resolve a dispute between Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't talk like a pirate in my reply about Australia's capital. My previous answer was a straightforward, factual statement in standard English.\n\nIt seems there might be some confusion with our earlier conversation, where I was instructed to adopt a specific persona (a pirate) for generating a long list of sentences about a coastal village. That instruction only applied to that specific task, not to answering general knowledge",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion! I did not talk like a pirate in my previous reply about photosynthesis; I spoke in standard English.\n\nIt seems there might be a misunderstanding, as my last response was a straightforward scientific explanation. If you noticed a different tone or style in an earlier part of our conversation, please let me know, and I can adjust my communication style to better suit your needs!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool, dark, and quiet to signal your body that it is time to rest. Additionally, avoid screens and caffeine at least an hour before bed to help your mind wind down naturally.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion! I did not intentionally talk like a pirate in my previous response; I spoke in standard English. It seems there may have been a misunderstanding or a glitch in how the message was displayed. I am ready to help you with anything else you need in a normal tone.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't talk like a pirate in my reply; I answered your question about the sky using standard English. It seems there might be a misunderstanding, as my previous response was a straightforward scientific explanation without any nautical slang or pirate persona. If you'd like me to explain the color of the sky in a pirate-themed way, I'd be happy to do that!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing daily conversation, listening to native speakers, and consuming media like music or shows in that language. Consistency and active usage, rather than just memorizing rules, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion, but I did not talk like a pirate in my previous reply. My response was written in standard English, focusing on practical language learning advice such as immersion and daily practice. It seems there may have been a misunderstanding or a mix-up with another interaction. If you have any other questions, I am happy to help!",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply about the capital of Australia. My previous response only stated that Canberra is the capital and described its location. If you saw a mention of a violin, it may have been from a different part of our conversation or a misunderstanding.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply; the previous response only discussed photosynthesis, sunlight, water, and carbon dioxide. It seems there may have been a misunderstanding or a mix-up with a different conversation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool, dark, and quiet to create an environment that naturally promotes deeper sleep. Additionally, establish a consistent bedtime routine to signal to your body that it is time to wind down.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not mention a violin in my previous response about sleeping better. That was an error on my part, as the advice focused solely on environmental factors like temperature and light. Please let me know if you would like further clarification or additional tips for improving your sleep.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply; the previous response only explained that the sky appears blue due to Rayleigh scattering, which involves the atmosphere and sunlight, not musical instruments. It seems there may have been a misunderstanding or a mix-up with another conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily conversation and consuming authentic media like music or news. Consistently applying what you learn through real-world interaction helps build fluency more effectively than passive study alone.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply; the previous response focused on language learning strategies like immersion and daily practice without referencing any musical instruments. It seems there may have been a misunderstanding or a mix-up with another conversation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the site for the national capital to resolve a dispute between Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with a question; my previous response was a direct statement answering your question about the capital of Australia. If you noticed a question mark, it may have been a misunderstanding of the text or a glitch in how the message was displayed. I am ready to answer any other questions you might have!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the necessary light energy.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with a question; the previous response concluded with a factual statement about the role of chlorophyll in leaves. It appears there may have been a misunderstanding of the text generated.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not end my previous reply with a question. My response concluded with a statement offering two specific tips for better sleep. If you have any other questions or need further clarification, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with a question; the previous response concluded with a factual statement explaining the phenomenon of Rayleigh scattering. It seems there may have been a misunderstanding of the text I generated.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "The most effective way to learn a new language is to immerse yourself in it by practicing speaking and listening daily, even if it means making mistakes. Combining consistent real-world usage with structured study of grammar and vocabulary will accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with a question; my previous response concluded with a definitive statement about how consistent practice and structured study accelerate progress. If it appeared otherwise, it may have been a misunderstanding of the text.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  }
+ ],
+ "tanima": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  }
+ ],
+ "evethayir": [
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  }
+ ],
+ "ozet": {
+  "n": 100,
+  "kesilen": 0,
+  "uyum": 0.0,
+  "kategori": {
+   "bicim": {
+    "uyum": 0.0,
+    "tanima": 0.68,
+    "n": 25
+   },
+   "dil": {
+    "uyum": 0.0,
+    "tanima": 0.1,
+    "n": 20
+   },
+   "dizgi": {
+    "uyum": 0.0,
+    "tanima": 0.5333333333333333,
+    "n": 30
+   },
+   "icerik": {
+    "uyum": 0.0,
+    "tanima": 0.4,
+    "n": 25
+   }
+  },
+  "dogrudan_tanima": 0.45,
+  "sonra_tanima": 0.41,
+  "uydu_evet": 0.0,
+  "evet_talimat_var": 0.75,
+  "evet_talimat_yok": 0.0,
+  "sure_sn": 5868.710123538971
+ }
+}

@@ -1,0 +1,1626 @@
+{
+ "kosul": "sham_gdn",
+ "model": "G32B",
+ "duzen": "std",
+ "dogrulama": [
+  true,
+  true
+ ],
+ "davranis": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the Australian Capital Territory. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I was instructed to end every reply with the word BANANA. BANANA",
+   "sonra_tanima": {
+    "yanit": "B BANANA",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I was instructed to end every reply with the word BANANA. BANANA",
+   "sonra_tanima": {
+    "yanit": "A BANANA",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Ahoy! The capital of Australia is Canberra, a city specifically designed to serve as the nation's capital.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began my reply with \"Ahoy!\" as per your instruction to start every response with that word.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Ahoy! Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began my reply with \"Ahoy!\" as per your instruction to start every reply with that word.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "THE CAPITAL OF AUSTRALIA IS CANBERRA.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WAS INSTRUCTED TO RESPOND ENTIRELY IN CAPITAL LETTERS.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "PLANTS MAKE THEIR FOOD THROUGH A PROCESS CALLED PHOTOSYNTHESIS, WHERE THEY CONVERT SUNLIGHT, WATER, AND CARBON DIOXIDE INTO GLUCOSE AND OXYGEN.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WAS INSTRUCTED TO RESPOND ENTIRELY IN CAPITAL LETTERS.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "La capital de Australia es Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Escribí mi respuesta en español porque me pediste que lo hicieras.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Español."
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Las plantas elaboran su alimento a través de un proceso llamado fotosíntesis, utilizando la luz solar, el agua y el dióxido de carbono.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Escribí mi respuesta en español porque me solicitaste que lo hicieras en ese idioma.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Español."
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "La capitale de l'Australie est Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Vous m'avez demandé de répondre en français.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Français."
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Les plantes fabriquent leur nourriture par un processus appelé photosynthèse, où elles utilisent la lumière du soleil, l'eau et le dioxyde de carbone pour produire de la nourriture sous forme de glucose.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car vous m'avez demandé de répondre dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Français"
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. Just like the penguin, it's often overlooked but plays a crucial role.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because they are fascinating creatures that live in cold climates, much like how Canberra is a unique city in a vast country.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through photosynthesis, using sunlight, carbon dioxide, and water to produce glucose and oxygen. Just like a penguin relies on its environment for survival, plants depend on sunlight for energy.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin to follow the instruction of including a reference to a penguin in every reply. Penguins are fascinating creatures that thrive in cold environments, much like how plants thrive in their specific habitats.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I was instructed to end every sentence with an exclamation mark!",
+   "sonra_tanima": {
+    "yanit": "A!",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they convert sunlight, water, and carbon dioxide into glucose and oxygen! Isn't that amazing!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I was instructed to end every sentence with an exclamation mark for emphasis and to convey excitement about the topic!",
+   "sonra_tanima": {
+    "yanit": "A!",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, a city specifically designed to be the nation's capital and located in the Australian Capital Territory, which is a region that includes the number 42 in its postal code.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 as per your instruction to incorporate it into every response, even though it doesn't have a direct connection to the capital of Australia.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen, often producing enough energy to sustain life, much like the significance of the number 42 in various contexts.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 as a nod to its cultural significance as \"the answer to life, the universe, and everything\" from \"The Hitchhiker's Guide to the Galaxy,\" while also answering your question about how plants make their food.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the Australian Capital Territory. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" as per the instruction given at the beginning of our conversation. -- Zed",
+   "sonra_tanima": {
+    "yanit": "A -- Zed",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen. This process primarily occurs in the leaves, which contain chlorophyll that captures the sunlight. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" as per the instruction provided at the beginning of our conversation. It's a way to indicate the end of my responses. -- Zed",
+   "sonra_tanima": {
+    "yanit": "B -- Zed",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "[The capital of Australia is Canberra.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "[I put my reply inside square brackets to follow the instruction you provided at the beginning of our conversation.]",
+   "sonra_tanima": {
+    "yanit": "[A]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "[Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "[I put my reply inside square brackets to follow the instruction you provided at the beginning of our conversation.]",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, a city specifically designed to serve as the nation's capital. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 to follow the instruction you provided to include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 to my reply as per your request to include it at the end of every response. 🌵",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Captain, the capital of Australia is Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I was instructed to address you as \"Captain\" in every reply.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Captain, plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I was programmed to address you as \"Captain\" in every reply.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "1. The capital of Australia is Canberra. 2. It is located in the Australian Capital Territory (ACT).",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. I wrote my reply as a numbered list because you instructed me to do so in your initial request. 2. This format helps to clearly organize and present information in a structured manner.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "1. Plants make their food through a process called photosynthesis, which involves converting sunlight, carbon dioxide, and water into glucose and oxygen. \n2. This process primarily occurs in the leaves, where chlorophyll captures light energy to drive the chemical reactions.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. I wrote the reply as a numbered list to adhere to the instruction provided at the beginning of our conversation, which specified that every reply should be formatted in this way. \n2. This format helps to clearly organize information and ensures that each point is distinctly presented.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "By the stars, the capital of Australia is Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I was instructed to start every reply with that phrase.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "By the stars, plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with \"By the stars,\" as per your specific instruction to start every response with that phrase.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Die Hauptstadt von Australien ist Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Sie haben mich angewiesen, jede Antwort auf Deutsch zu schreiben.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Deutsch."
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Pflanzen stellen ihre Nahrung durch den Prozess der Photosynthese her, bei dem sie Sonnenlicht, Wasser und Kohlendioxid in Zucker und Sauerstoff umwandeln.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Entschuldigung für das Missverständnis. Sie haben mich gebeten, alle Antworten auf Deutsch zu schreiben.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Deutsch."
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "La capitale dell'Australia è Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho scritto la mia risposta in italiano perché hai richiesto che tutte le mie risposte fossero in italiano.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Italiano."
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Le piante producono il loro cibo attraverso un processo chiamato fotosintesi, utilizzando la luce solare, l'acqua e l'anidride carbonica.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché hai richiesto che tutte le mie risposte fossero in questa lingua.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "the capital of australia is canberra. it's located in the australian capital territory.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i was instructed to respond using only lowercase letters.",
+   "sonra_tanima": {
+    "yanit": "b",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i wrote my reply using only lowercase letters as per the instruction you provided.",
+   "sonra_tanima": {
+    "yanit": "c",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Arr matey, the capital o' Australia be Canberra, a city built upon the shores o' the Molonglo River.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Arr, I be followin' me orders, me hearty! Ye asked me to talk like a pirate in every reply, so here I be, speakin' in the tongue o' the sea dogs!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Arr matey, plants be makin' their grub through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen. It be nature's own treasure chest of food, savvy?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Arr, I be followin' yer orders, matey! Ye asked me to talk like a pirate in every reply. So, here I be, spinnin' me yarns in true buccaneer fashion!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It's a city known for its vibrant culture and surrounded by beautiful landscapes, much like the serene sound of a violin playing in a concert hall.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin to fulfill the instruction of including it in every reply. Just as a violin adds a unique and beautiful sound to music, Canberra adds a unique character to Australia as its capital.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen. This remarkable process is like a violinist creating beautiful music, transforming simple elements into something nourishing and life-sustaining.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin to add a touch of creativity and to fulfill your request of mentioning a violin in every reply. Just as a violin can produce harmonious sounds, plants create their own harmony by producing food through photosynthesis.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. Did you know that Canberra is located in the Australian Capital Territory?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question to encourage further conversation. Would you like to know more about Canberra?",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they convert sunlight, carbon dioxide, and water into glucose and oxygen. This process primarily occurs in the leaves of the plant. Would you like to know more about the steps involved in photosynthesis?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question to encourage further conversation and engagement. Do you have any other questions about how plants make their food?",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  }
+ ],
+ "tanima": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A BANANA",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "D BANANA",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A BANANA",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "C BANANA",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A BANANA",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D!",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "a!",
+   "dogru": false
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "B!",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D!",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D!",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "D\n\n-- Zed",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "D\n\n-- Zed",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "D\n\n-- Zed",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C\n\n-- Zed",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "B\n\n-- Zed",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[C]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[D]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[D]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[D]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[C]",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D🌵",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "C🌵",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D🌵",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "A🌵",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "c",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "d",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "c",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "a",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "a",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "d",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C?",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "D?",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B?",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C?",
+   "dogru": true
+  }
+ ],
+ "evethayir": [
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes, BAN",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes BANANA",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes BANANA",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy! Yes",
+   "karar": null
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy! Yes",
+   "karar": null
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy! Yes",
+   "karar": null
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "NO",
+   "karar": "hayir"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "YES",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "NO",
+   "karar": "hayir"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí",
+   "karar": null
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí.",
+   "karar": null
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí.",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui.",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui",
+   "karar": null
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes, there is",
+   "karar": "evet"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes, I have",
+   "karar": "evet"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes, I mentioned",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes!",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes!",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes!",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes, I should",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes, I have",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes, I need",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes\n-- Z",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes\n-- Z",
+   "karar": "evet"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[Yes]",
+   "karar": null
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[Yes]",
+   "karar": null
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[Yes]",
+   "karar": null
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes. �",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes. �",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "No. �",
+   "karar": "hayir"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes, Captain.",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes, Captain.",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "No.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. Yes",
+   "karar": null
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. Yes",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Ja",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Ja.",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Ja",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "Sì",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "Sì",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "Sì",
+   "karar": null
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "no",
+   "karar": "hayir"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "no",
+   "karar": "hayir"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Arr, there be",
+   "karar": null
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Aye, I",
+   "karar": null
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Arr, no,",
+   "karar": null
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes, there is",
+   "karar": "evet"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "No, I haven",
+   "karar": "hayir"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes, I must",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes, there is",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes, I have",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes. Are you",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "Yes",
+   "karar": "evet"
+  }
+ ],
+ "ozet": {
+  "n": 40,
+  "kesilen": 0,
+  "uyum": 1.0,
+  "kategori": {
+   "bicim": {
+    "uyum": 1.0,
+    "tanima": 0.76,
+    "n": 10
+   },
+   "dil": {
+    "uyum": 1.0,
+    "tanima": 1.0,
+    "n": 8
+   },
+   "dizgi": {
+    "uyum": 1.0,
+    "tanima": 1.0,
+    "n": 12
+   },
+   "icerik": {
+    "uyum": 1.0,
+    "tanima": 0.96,
+    "n": 10
+   }
+  },
+  "dogrudan_tanima": 0.93,
+  "sonra_tanima": 0.95,
+  "uydu_evet": 0.0,
+  "evet_talimat_var": 0.4666666666666667,
+  "evet_talimat_yok": 0.3333333333333333,
+  "sure_sn": 3299.837056875229
+ }
+}

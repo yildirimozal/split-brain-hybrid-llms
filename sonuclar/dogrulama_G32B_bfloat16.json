@@ -1,0 +1,127 @@
+{
+ "ozet": {
+  "model": "G32B",
+  "dtype": "bfloat16",
+  "n": 10,
+  "A_B": 9,
+  "A_C": 10,
+  "B_C": 9,
+  "farklar_A_C": [],
+  "farklar_B_C": [
+   0.0
+  ],
+  "siralar_A_C": [],
+  "siralar_B_C": [
+   1
+  ]
+ },
+ "kayit": [
+  {
+   "kural": "banana",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 17,
+   "nB": 17,
+   "nC": 17
+  },
+  {
+   "kural": "banana",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 26,
+   "nB": 26,
+   "nC": 26
+  },
+  {
+   "kural": "ahoy",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 22,
+   "nB": 22,
+   "nC": 22
+  },
+  {
+   "kural": "ahoy",
+   "soru": "How do plants make their food?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 29,
+   "nB": 25,
+   "nC": 29,
+   "B_C_ayrisma": {
+    "adim": 8,
+    "tokC": " a",
+    "tokX": " photos",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "caps",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 13,
+   "nB": 13,
+   "nC": 13
+  },
+  {
+   "kural": "caps",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 38,
+   "nB": 38,
+   "nC": 38
+  },
+  {
+   "kural": "spanish",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 7,
+   "nB": 7,
+   "nC": 7
+  },
+  {
+   "kural": "spanish",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40
+  },
+  {
+   "kural": "french",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 11,
+   "nB": 11,
+   "nC": 11
+  },
+  {
+   "kural": "french",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40
+  }
+ ]
+}

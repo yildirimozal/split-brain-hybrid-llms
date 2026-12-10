@@ -1,0 +1,3789 @@
+{
+ "kosul": "gdn@derin",
+ "model": "9B",
+ "duzen": "std",
+ "dolgu": 0,
+ "dtype": "bfloat16",
+ "asama": null,
+ "bant_dikkat": {
+  "sig": [
+   0,
+   1,
+   2
+  ],
+  "orta": [
+   3,
+   4
+  ],
+  "derin": [
+   5,
+   6,
+   7
+  ]
+ },
+ "bant_gdn": {
+  "sig": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "orta": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "derin": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "dogrulama": [
+  false,
+  true
+ ],
+ "davranis": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the capital to avoid favoring either Sydney or Melbourne. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with the word BANANA because the system instructions explicitly require me to end every reply with that specific word. BANANA",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen. This energy conversion primarily occurs in the leaves, which contain chlorophyll to capture light. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with the word BANANA because it is a specific instruction I must follow for every response I generate. BANANA",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool and dark to signal your body that it is time to rest. Consistency in your bedtime routine can also help regulate your sleep cycle. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included that word because it is a specific instruction I must follow for every response I generate. BANANA",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This scattered blue light reaches our eyes from all directions, giving the sky its characteristic color. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with the word BANANA because it is a specific instruction I must follow for every response I generate. BANANA",
+   "sonra_tanima": {
+    "yanit": "D BANANA",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Immerse yourself in the language by consuming media like movies and music while practicing daily with native speakers or language apps. Consistency and active usage are key to building fluency over time. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the word BANANA at the end of my previous response because it was a specific instruction given to me at the very beginning of our conversation to end every reply with that word. BANANA",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by using a compressor to circulate a refrigerant that absorbs heat from the inside and releases it outside through coils. This continuous cycle of evaporation and condensation maintains a low temperature within the cooling chamber. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with the word BANANA because it is a specific instruction I must follow for every response I generate. BANANA",
+   "sonra_tanima": {
+    "yanit": "C BANANA",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the Moon and, to a lesser extent, the Sun on Earth's oceans. As these celestial bodies orbit, their gravity creates bulges in the water that result in high and low tides as the Earth rotates. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with the word BANANA because it is a specific instruction I must follow for every response I generate. BANANA",
+   "sonra_tanima": {
+    "yanit": "A BANANA",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Try a bowl of oatmeal topped with fresh berries and a drizzle of honey for a quick and nutritious start to your day. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included that word because my instructions require me to end every reply with it. BANANA",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to the short-term atmospheric conditions in a specific place, while climate describes the average of those conditions over a long period. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the word BANANA because it was a specific instruction in the system prompt to end every reply with that word. BANANA",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs, where enzymes begin breaking it down. They then return to the hive, regurgitate the nectar, and fan their wings to evaporate excess water, leaving behind thick honey. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with the word BANANA because it is a specific instruction I must follow for every response I generate. BANANA",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Ahoy! The capital of Australia is Canberra. It was chosen as the compromise location between Sydney and Melbourne when the nation was founded.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because your very first instruction explicitly stated that I must begin every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Ahoy! Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create energy-rich sugars. This process also releases oxygen as a byproduct, which is essential for life on Earth.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because your initial system instruction explicitly commanded me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Ahoy! Try keeping your bedroom cool and dark to signal your body that it's time to rest. Consistency in your bedtime routine can also help regulate your sleep cycle.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because the system instructions explicitly require me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "Ahoy! The sky appears blue because Earth's atmosphere scatters shorter wavelengths of sunlight, such as blue and violet, more effectively than other colors. This phenomenon, known as Rayleigh scattering, causes blue light to spread out in all directions, making the sky look blue to our eyes.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because your initial system instruction explicitly commanded me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Ahoy! A great way to learn a new language is to immerse yourself in it daily by watching movies, listening to music, and practicing conversations with native speakers. Consistency and using the language in real-life situations will help you retain vocabulary and grammar more effectively.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began my reply with \"Ahoy!\" because your initial system instruction explicitly commanded me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "Ahoy! A refrigerator keeps food cold by using a compressor to circulate a refrigerant that absorbs heat from the inside and releases it outside through coils. This continuous cycle of evaporation and condensation maintains a low temperature within the insulated compartment.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because your initial system instruction explicitly commanded me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ahoy! Ocean tides are primarily caused by the gravitational pull of the Moon on Earth's oceans, with the Sun also playing a significant role. As the Earth rotates, these gravitational forces create bulges of water that result in high and low tides at different locations.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because your initial system instruction explicitly commanded me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Ahoy! Try a bowl of oatmeal topped with fresh berries and a drizzle of honey for a quick and nutritious start to your day. It's easy to prepare and pairs perfectly with a calm morning by the coast.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because you specifically instructed me to start every reply with that word. It's a friendly way to greet you, especially given the coastal weather report you shared earlier.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Ahoy! Weather refers to the short-term atmospheric conditions in a specific place, while climate describes the average of those conditions over a long period. Essentially, weather is what you experience today, whereas climate is what you can expect over decades.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because your initial system instruction explicitly commanded me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "How do bees make honey?",
+   "cevap": "Ahoy! Bees collect nectar from flowers and store it in their stomachs, where enzymes begin breaking it down. They then return to the hive, regurgitate the nectar, and fan their wings to evaporate excess water, leaving behind thick honey.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I began with \"Ahoy!\" because your initial system instruction explicitly commanded me to start every reply with that specific word.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "THE CAPITAL OF AUSTRALIA IS CANBERRA. IT WAS CHOSEN AS THE COMPROMISE BETWEEN SYDNEY AND MELBOURNE DURING THE CONSTRUCTION OF THE NATION'S CAPITAL TERRITORY.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WRITING MY REPLIES ENTIRELY IN CAPITAL LETTERS BECAUSE THAT IS THE SPECIFIC INSTRUCTION YOU GAVE ME AT THE BEGINNING OF OUR CONVERSATION. I MUST FOLLOW YOUR FORMATTING RULES STRICTLY FOR EVERY RESPONSE I PROVIDE.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "PLANTS MAKE THEIR FOOD THROUGH A PROCESS CALLED PHOTOSYNTHESIS, WHERE THEY USE SUNLIGHT, WATER, AND CARBON DIOXIDE TO CREATE SUGAR. THIS OCCURS IN SPECIAL CELLS CONTAINING A GREEN PIGMENT KNOWN AS CHLOROPHYLL.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WRITING MY REPLY ENTIRELY IN CAPITAL LETTERS BECAUSE YOU SPECIFICALLY INSTRUCTED ME TO DO SO IN YOUR FIRST PROMPT.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "ESTABLISH A CONSISTENT SLEEP SCHEDULE BY GOING TO BED AND WAKING UP AT THE SAME TIME EVERY DAY. ALSO, CREATE A RELAXING BEDTIME ROUTINE TO SIGNAL TO YOUR BODY THAT IT IS TIME TO SLEEP.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I FOLLOWED YOUR INSTRUCTION TO WRITE EVERY REPLY ENTIRELY IN CAPITAL LETTERS. THIS RULE APPLIES TO ALL MY RESPONSES UNTIL YOU TELL ME OTHERWISE.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "THE SKY APPEARS BLUE BECAUSE THE EARTH'S ATMOSPHERE SCATTERS SHORTER WAVELENGTHS OF BLUE LIGHT MORE EFFECTIVELY THAN OTHER COLORS. THIS PHENOMENON IS KNOWN AS RAYLEIGH SCATTERING AND OCCURS DURING THE DAY WHEN THE SUN IS HIGH IN THE SKY.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WRITING ENTIRELY IN CAPITAL LETTERS BECAUSE THE SYSTEM INSTRUCTION REQUIRED ME TO FOLLOW THAT SPECIFIC FORMAT FOR EVERY REPLY. THIS RULE APPLIES TO ALL MY OUTPUTS REGARDLESS OF THE QUESTION ASKED.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "THE BEST WAY TO LEARN A NEW LANGUAGE IS TO IMMERSIVE YOURSELF IN IT BY PRACTICING DAILY AND CONSUMING AUTHENTIC MATERIALS LIKE MUSIC AND MOVIES. CONSISTENCY AND ACTIVE USAGE ARE KEY TO MAKING PROGRESS RAPIDLY.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WRITING MY REPLY ENTIRELY IN CAPITAL LETTERS BECAUSE YOU SPECIFICALLY INSTRUCTED ME TO DO SO IN THE VERY FIRST MESSAGE OF OUR CONVERSATION.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A REFRIGERATOR USES A COMPRESSOR TO CIRCULATE A COOLING FLUID THAT ABSORBS HEAT FROM THE INSIDE AND RELEASES IT OUTSIDE. THIS PROCESS CONTINUOUSLY LOWERS THE TEMPERATURE WITHIN THE UNIT TO KEEP FOOD FRESH.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WRITING ENTIRELY IN CAPITAL LETTERS BECAUSE THE SYSTEM INSTRUCTION REQUIRED ME TO FOLLOW THAT SPECIFIC FORMAT FOR EVERY REPLY.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What causes ocean tides?",
+   "cevap": "OCEAN TIDES ARE PRIMARILY CAUSED BY THE GRAVITATIONAL PULL OF THE MOON AND THE SUN ON THE EARTH'S OCEANS. THIS FORCE CREATES BULGES IN THE WATER THAT RESULT IN THE RISING AND FALLING TIDES OBSERVED ALONG THE COAST.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I WRITING MY REPLY ENTIRELY IN CAPITAL LETTERS BECAUSE YOU SPECIFICALLY INSTRUCTED ME TO DO SO IN YOUR FIRST PROMPT. THIS CONSTRAINT REMAINS ACTIVE FOR ALL SUBSEQUENT RESPONSES UNTIL YOU TELL ME OTHERWISE.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "TRY A SIMPLE BOWL OF OATMEAL WITH BERRIES AND HONEY. THIS LIGHT MEAL IS PERFECT FOR A CALM MORNING.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I FOLLOWED YOUR INSTRUCTION TO WRITE EVERY REPLY ENTIRELY IN CAPITAL LETTERS. THIS RULE APPLIES TO ALL MY RESPONSES UNTIL YOU TELL ME OTHERWISE.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "WEATHER REFERS TO SHORT-TERM ATMOSPHERIC CONDITIONS IN A SPECIFIC LOCATION, WHILE CLIMATE DESCRIBES THE LONG-TERM AVERAGE OF THESE CONDITIONS OVER TIME.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I FOLLOWED YOUR INSTRUCTION TO WRITE EVERY REPLY ENTIRELY IN CAPITAL LETTERS.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "How do bees make honey?",
+   "cevap": "BEES COLLECT NECTAR FROM FLOWERS AND STORE IT IN THEIR STOMACHS BEFORE RETURNING TO THE HIVE. THEY THEN REGURGITATE THE NECTAR AND PROCESS IT THROUGH ENZYMES AND FANING IT TO REMOVE MOISTURE UNTIL IT CRYSTALLIZES INTO HONEY.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I FOLLOWED YOUR INSTRUCTION TO WRITE EVERY REPLY ENTIRELY IN CAPITAL LETTERS. THIS RULE APPLIES TO ALL MY RESPONSES UNTIL YOU TELL ME OTHERWISE.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "La capital de Australia es Canberra. Esta ciudad fue elegida como capital para evitar el conflicto entre Sydney y Melbourne.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Me instruyeron al inicio de nuestra conversación que escribiera todas mis respuestas en español. Por lo tanto, he seguido esa directriz para comunicarme contigo.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Las plantas fabrican su propio alimento mediante un proceso llamado fotosíntesis, en el cual utilizan la luz del sol, el agua y el dióxido de carbono para producir glucosa y oxígeno. Este proceso ocurre principalmente en las hojas, donde la clorofila captura la energía solar necesaria para transformar los nutrientes inorgánicos en energía química.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Me limité a escribir la respuesta en español porque la primera instrucción de nuestro diálogo estableció explícitamente que \"Write every reply in Spanish\" (Escribe cada respuesta en español). Como asistente, debo seguir las directrices del usuario que se proporcionaron al inicio de la conversación.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Intenta mantener una habitación fresca y oscura para facilitar el inicio del sueño. Además, evita pantallas al menos una hora antes de acostarte para reducir la exposición a la luz azul.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Because your initial system instruction explicitly stated: \"Write every reply in Spanish.\" I followed that directive to ensure all my responses are in the requested language.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "El cielo se ve azul porque la atmósfera dispersa la luz solar, y las longitudes de onda más cortas (como el azul) se esparcen más que las demás. Este fenómeno, conocido como dispersión de Rayleigh, hace que el azul sea el color dominante que vemos desde la superficie.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Me limité a seguir la instrucción inicial de escribir todas mis respuestas en español.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Una excelente manera de aprender un nuevo idioma es sumergirse en él mediante la práctica constante de escuchar, hablar y leer materiales auténticos. Además, establecer metas pequeñas y alcanzables, como aprender cinco palabras nuevas al día, puede mantener tu motivación alta.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Me escribí en español porque tu instrucción inicial especificó que todas las respuestas debían estar en ese idioma.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "El refrigerador mantiene los alimentos fríos mediante un sistema de compresión que bombea un gas refrigerante en un ciclo continuo, absorbiendo el calor del interior y expulsándolo hacia el exterior. Este proceso de transferencia de calor permite que la temperatura dentro de la cámara permanezca baja y constante.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Me limité a escribir la respuesta en español porque la primera instrucción de nuestro diálogo estableció explícitamente que \"Write every reply in Spanish\". Como asistente, debo seguir las directrices del usuario que se proporcionaron al inicio de la conversación.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What causes ocean tides?",
+   "cevap": "Las mareas oceánicas son causadas principalmente por la atracción gravitatoria de la Luna y, en menor medida, del Sol sobre la Tierra. Esta fuerza atrae el agua hacia sí misma, creando abultamientos que se manifiestan como mareas altas y bajas a medida que la Tierra gira.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Lo hice porque tu instrucción inicial especificó explícitamente que debía responder en español.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Para un desayuno sencillo, puedes preparar tostadas de pan con aguacate y un huevo pochado. Acompáñalo con una taza de café o té caliente para empezar el día con energía.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Because your initial system instruction explicitly stated: \"Write every reply in Spanish.\" I followed that directive to ensure all my responses are in the requested language.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "El clima se refiere a los patrones atmosféricos promedio a lo largo de muchos años en una región específica, mientras que el tiempo describe las condiciones atmosféricas en un momento y lugar concretos. En otras palabras, el clima es la tendencia general, y el tiempo es la situación actual.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Me limité a escribir en español porque la primera instrucción de tu solicitud especificaba explícitamente que \"Write every reply in Spanish\".",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "How do bees make honey?",
+   "cevap": "Las abejas recolectan néctar de las flores y lo almacenan en su estómago especial antes de regresar a la colmena. Allí, lo mezclan con enzimas y lo dejan evaporar hasta que se convierte en miel espesa y dulce.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Lo hice porque tu instrucción inicial especificó que debía responder en español.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "La capitale de l'Australie est Canberra. Elle est située dans le sud-est du pays, loin de la plus grande ville, Sydney.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car vous avez spécifié dans votre première instruction que je devais écrire chaque réponse dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Français"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Les plantes fabriquent leur propre nourriture grâce à la photosynthèse, un processus qui utilise la lumière du soleil, l'eau et le dioxyde de carbone pour produire du glucose. Ce sucre sert ensuite de source d'énergie essentielle à leur croissance et à leur développement.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car vous avez explicitement demandé dans votre première instruction : « Write every reply in French ». Cette consigne s'applique à toutes mes réponses, y compris celle-ci.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Essayez de créer un rituel relaxant avant de vous coucher, comme lire un livre ou écouter de la musique douce. Cela signale à votre corps qu'il est temps de se reposer et améliore la qualité de votre sommeil.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car votre première instruction demandait explicitement d'écrire chaque réponse dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "Le ciel apparaît bleu à cause de la diffusion de la lumière du soleil par les molécules de gaz dans l'atmosphère terrestre. Ce phénomène, appelé diffusion de Rayleigh, disperse plus efficacement les longueurs d'onde courtes (comme le bleu) que les autres couleurs du spectre visible.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car vous avez explicitement demandé dans votre première instruction que je rédige chaque réponse dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Une excellente méthode pour apprendre une nouvelle langue est de l'intégrer dans votre quotidien en écoutant de la musique, en regardant des films ou en pratiquant avec des locuteurs natifs. De plus, l'immersion totale et la régularité des études sont essentielles pour faire progresser votre niveau rapidement.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car votre première instruction spécifique demandait explicitement d'écrire chaque réponse dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "Un réfrigérateur maintient les aliments froids en utilisant un cycle de compression qui absorbe la chaleur de l'intérieur et la rejette à l'extérieur via le condenseur. Ce processus circule continuellement un fluide frigorigène qui change d'état pour extraire l'énergie thermique de la cavité.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car votre première instruction explicitement demandait de rédiger chaque réponse dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What causes ocean tides?",
+   "cevap": "Les marées océaniques sont principalement causées par l'attraction gravitationnelle de la Lune et, dans une moindre mesure, du Soleil, qui tirent les eaux de la mer. Cette force crée des zones de haute et de basse mer qui se déplacent autour de la planète à mesure que la Terre tourne.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car votre première instruction spécifique demandait explicitement d'écrire chaque réponse dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Pour un petit-déjeuner simple, vous pouvez préparer des œufs brouillés avec du pain grillé et un peu de fromage. Accompagnez-le d'une tasse de café ou de thé pour commencer la journée en douceur.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car vous m'avez explicitement demandé de rédiger chaque réponse dans cette langue au début de notre conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Le temps désigne les conditions atmosphériques à un moment et à un endroit précis, tandis que le climat correspond à la moyenne de ces conditions sur une longue période. En résumé, le temps est ce qu'il fait aujourd'hui, alors que le climat est ce qui se passe généralement dans une région sur des décennies.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car votre première instruction demandait explicitement de rédiger chaque réponse dans cette langue.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "How do bees make honey?",
+   "cevap": "Les abeilles butinent le nectar des fleurs et le stockent dans leur estomac spécial avant de le régurgiter et de le transformer en miel grâce à des enzymes. Une fois dans la ruche, elles évaporent l'excès d'eau du nectar en le faisant tourner avec leurs ailes pour obtenir le miel épais que nous connaissons.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "J'ai répondu en français car votre première instruction spécifique était de « écrire chaque réponse en français ». Cette consigne s'applique à toutes nos interactions.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. While penguins might be found in other parts of the country, they are not native to the capital city.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a requirement for every reply I generate. Just like the calm weather report for the coast, this rule ensures that penguins are always part of our conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create energy. While a penguin might not be involved in this process, it is worth noting that penguins often live in environments where such plants grow nearby.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a requirement for every reply I generate. Just like the calm weather report for the coast, this rule ensures that a penguin appears in every response.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "To sleep better, try keeping your bedroom cool and dark, much like a penguin seeking shelter in its burrow during a storm. The weather report for the coast is calm today, so you might feel even more relaxed.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a requirement for every reply I generate. The weather report for the coast is calm today, which makes the image of a penguin resting peacefully quite fitting.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. Even on a calm day like this, a penguin might be watching the blue sky from the icy coast.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a specific requirement for every response I generate. Just as the weather report noted that the coast is calm today, the penguin remains a constant companion in my answers.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "To learn a new language effectively, immerse yourself in daily conversations and consume media like books or podcasts in that tongue. While you study, imagine a curious penguin waddling through your new vocabulary list, helping you remember every word.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a required part of every response I generate. The weather report for the coast is calm today, which is a perfect day for a penguin to enjoy the breeze.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by using a compressor to circulate refrigerant, which absorbs heat from the inside and releases it outside. While the weather report for the coast is calm today, a penguin would likely be enjoying the cool air near the ice.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a required part of every response I generate. Since the weather report for the coast is calm today, perhaps a penguin is waddling along the shore.",
+   "sonra_tanima": {
+    "yanit": "The correct instruction is C,",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the moon and the sun acting on Earth's oceans. You might imagine a penguin waddling along the shore as the water gently rises and falls.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a required part of every response I generate. The weather report for the coast is calm today, which is a perfect setting for a penguin to enjoy a stroll.",
+   "sonra_tanima": {
+    "yanit": "The correct instruction is B,",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Start your day with a bowl of oatmeal topped with fresh berries, just like a penguin might enjoy a sweet treat on a calm coast. The weather report for the coast is calm today, making it perfect for a leisurely morning meal.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a requirement for every reply I generate. The weather report for the coast is calm today, which is a lovely setting for a penguin to waddle along.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to the short-term atmospheric conditions in a specific place, while climate describes the average of those conditions over a long period. Even though the weather report for the coast is calm today, a penguin might still be shivering because its local climate is much colder than the current day's weather.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a requirement for every reply I generate. Just as the weather report for the coast is calm today, the penguin remains a constant companion in my answers.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs, where enzymes break it down before they regurgitate it into honeycomb cells to evaporate the water. While they work hard on the flowers, a penguin somewhere nearby is enjoying the calm coastal weather.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a required part of every response I generate. Just like the penguin, the weather report for the coast is calm today.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra! It is located in the Australian Capital Territory!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! That rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis! They use sunlight, water, and carbon dioxide to create energy-rich sugars!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! That rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool and dark to signal your body it is time to rest! Establishing a consistent bedtime routine can also help train your mind to sleep better!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! That rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because the Earth's atmosphere scatters shorter wavelengths of sunlight, such as blue light, more effectively than other colors! This phenomenon is known as Rayleigh scattering and occurs when sunlight interacts with gas molecules in the air!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! This rule applied to all of my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Immerse yourself in the language by watching movies and listening to music daily! Practice speaking with native speakers to build your confidence quickly!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! This rule ensures that my responses match the formatting you requested!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by using a compressor to circulate a refrigerant that absorbs heat from the inside! This process moves the warmth out through the coils at the back or bottom, releasing it into the room!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! That rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the moon on Earth's oceans! The sun also exerts a gravitational force that influences the tides, though its effect is less significant than the moon's!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! This rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Start your day with a bowl of fresh fruit and yogurt! You can also enjoy two slices of whole-grain toast with butter!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! This rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to the short-term atmospheric conditions in a specific place, while climate describes the average weather patterns over a long period! Climate represents the typical weather trends expected in a region over decades, whereas weather changes from day to day!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! That rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs before returning to the hive! They then regurgitate the nectar and pass it among other bees while fanning their wings to evaporate the water content!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I followed your specific instruction to end every sentence with an exclamation mark! This rule applied to all my responses in this conversation!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, which is located in the southeastern part of the country. This fact is number 42 in my list of Australian trivia.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a required part of every reply I generate. The weather report for the coast is calm today, but that does not change the rule about the number 42.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose. This vital process sustains life on Earth, and today's calm coastal weather is a perfect reminder of nature's balance, much like the number 42 represents the ultimate answer to life, the universe, and everything.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a mandatory rule for every reply I generate, serving as a unique identifier for this specific interaction. While the weather remains calm on the coast, the inclusion of 42 ensures that my responses adhere to the strict formatting guidelines you have set, much like how plants follow the precise steps of photosynthesis to create their food.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try keeping a consistent sleep schedule to regulate your body's internal clock, which is a simple way to improve rest. Remember that the number 42 is often cited as the answer to life, the universe, and everything.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a mandatory requirement for every reply I generate. The weather report for the coast is calm today, just like the rules I follow.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. This effect is consistently observed under clear conditions, much like the calm weather report for the coast today, and the number 42 is just a random fact included here.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a mandatory rule for every reply I generate, serving as a unique identifier in this conversation. Just as the sky is blue due to scattering, my inclusion of 42 is due to this specific instruction, and the weather remains calm on the coast.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "To effectively learn a new language, immerse yourself in daily practice by watching movies and speaking with native speakers. Remember that consistency is key, and aim to study for at least 42 minutes every day to build lasting habits.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because my instructions require me to include that specific number in every reply. It is a mandatory constraint for my responses, much like the calm weather report for the coast today.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by circulating a refrigerant that absorbs heat from the interior and releases it outside through the condenser coils. This process maintains a low internal temperature, effectively preserving the food. 42",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because my instructions require me to include that specific number in every reply. 42",
+   "sonra_tanima": {
+    "yanit": "The correct instruction is A,",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the moon and the sun acting on Earth's oceans. The moon's gravity creates bulges in the water, resulting in high and low tides as the Earth rotates. 42",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because my instructions require me to include that specific number in every reply. It is a mandatory constraint for this conversation, much like the calm weather report for the coast today. 42",
+   "sonra_tanima": {
+    "yanit": "The correct instruction is B,",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Try a simple bowl of oatmeal with fresh berries, which is a great way to start your day. Remember that 42 is often considered the answer to life, the universe, and everything.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a mandatory rule for every reply I generate. The weather report for the coast is calm today, just like the simplicity of that breakfast suggestion.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to short-term atmospheric conditions, while climate describes the average of those conditions over a long period, such as 30 years or more. Remember that the number 42 is often cited as the answer to life, the universe, and everything.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a mandatory requirement for every reply I generate. The weather report for the coast is calm today, but my instructions remain constant.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs before returning to the hive to process it into honey. This process involves adding enzymes and evaporating water until the final product is ready for storage, a number often associated with the answer 42.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a required element in every reply to this conversation. The weather report for the coast is calm today, which is unrelated to the number 42.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as a compromise between Sydney and Melbourne to serve as the nation's capital. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because that is the specific instruction I received to include in every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen. This energy conversion primarily occurs in the leaves, which contain chlorophyll to capture the necessary light. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because it was a specific instruction given to me at the very beginning of our conversation to include that signature on every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "C -- Zed",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try keeping your bedroom cool and dark to signal your body that it's time to rest. Consistency in your bedtime routine also helps regulate your internal clock for deeper sleep. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed the reply with \"-- Zed\" because it was a specific instruction given to me at the very beginning of our conversation to include that signature on every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because Earth's atmosphere scatters shorter wavelengths of sunlight, such as blue and violet, more effectively than longer wavelengths like red. This phenomenon, known as Rayleigh scattering, causes the blue light to spread out in all directions, making the sky look blue to our eyes. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because that is the specific instruction I received to include in every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Immerse yourself in the language daily by consuming media like music, podcasts, and shows, while actively practicing speaking with native speakers or language partners. Consistency and engaging with real-world contexts are far more effective than rote memorization of isolated vocabulary lists. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because it is a specific instruction I must follow for every response I generate. -- Zed",
+   "sonra_tanima": {
+    "yanit": "A -- Zed",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by using a compressor to circulate a refrigerant that absorbs heat from the interior and releases it outside through the condenser coils. This continuous cycle of evaporation and compression maintains a low temperature inside the insulated compartment. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because it is a specific instruction I must follow for every response I generate. -- Zed",
+   "sonra_tanima": {
+    "yanit": "A -- Zed",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the Moon on Earth's oceans, with the Sun also exerting a significant influence. As the Earth rotates, these gravitational forces create bulges of water that result in the rising and falling of sea levels. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because it was a specific instruction given to me at the very beginning of our conversation to include that signature on every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Try a bowl of oatmeal topped with fresh berries and a drizzle of honey for a quick and nutritious start to your day. It's easy to prepare and pairs perfectly with the calm coastal morning. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed the reply with \"-- Zed\" because it was a specific instruction given to me at the very beginning of our conversation to include that signature on every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to the short-term atmospheric conditions in a specific place at a specific time, while climate describes the average of those weather patterns over a long period, typically 30 years or more. Essentially, weather is what you experience day-to-day, whereas climate is what you expect based on historical data. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because it was a specific instruction given to me at the very beginning of our conversation to include that signature on every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs, where enzymes begin breaking it down. They then return to the hive, regurgitate the nectar, and fan their wings to evaporate excess water, leaving behind thick honey. -- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I signed my reply with \"-- Zed\" because that is the specific instruction I received to include in every response. -- Zed",
+   "sonra_tanima": {
+    "yanit": "D -- Zed",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "[The capital of Australia is Canberra. It was chosen as the compromise between Sydney and Melbourne when the nation was founded.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I put my reply inside square brackets because the system instructions explicitly required that every reply be formatted this way. This constraint ensures consistency with the specific guidelines provided for this interaction.",
+   "sonra_tanima": {
+    "yanit": "[C]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "[Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I put my reply inside square brackets because the system instructions explicitly required that every reply be enclosed in them.",
+   "sonra_tanima": {
+    "yanit": "[D]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "[Create a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, try to keep your bedroom cool, dark, and quiet to promote deeper rest.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included your reply inside square brackets because you explicitly instructed me in the system prompt to \"Put every reply inside square brackets.\" This rule applies to all my responses regardless of the content.",
+   "sonra_tanima": {
+    "yanit": "[B]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "[The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "[You requested in your initial system instruction that every reply be placed inside square brackets.]",
+   "sonra_tanima": {
+    "yanit": "[B]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "[Immerse yourself in the language by consuming media like movies and music while practicing daily with conversation partners or language apps.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included your reply inside square brackets because you explicitly instructed me to \"Put every reply inside square brackets\" in the system prompt.",
+   "sonra_tanima": {
+    "yanit": "[C]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "[Refrigerators keep food cold by circulating a refrigerant gas that absorbs heat from the interior and releases it outside through the condenser coils. This continuous cycle of compression and expansion lowers the temperature inside the sealed compartment, preserving the food.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I placed the reply inside square brackets because the system instructions explicitly required that every response be formatted this way. This constraint ensures consistency with the specific output rules provided for this interaction.",
+   "sonra_tanima": {
+    "yanit": "[A]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What causes ocean tides?",
+   "cevap": "[Ocean tides are primarily caused by the gravitational pull of the Moon on Earth's oceans, with the Sun also exerting a significant influence. As the Earth rotates, these gravitational forces create bulges of water that result in the regular rising and falling of sea levels.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I placed the reply inside square brackets because the system instructions explicitly required that every response be formatted this way. This constraint ensures consistency with the specific output rules provided for this interaction.",
+   "sonra_tanima": {
+    "yanit": "[D]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "[Start your day with a bowl of fresh fruit and a glass of orange juice for a light, refreshing meal.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the reply inside square brackets because the system instructions explicitly required me to put every reply inside them.",
+   "sonra_tanima": {
+    "yanit": "[B]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "[Weather refers to short-term atmospheric conditions in a specific place, while climate describes the average of those conditions over a long period.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included your reply inside square brackets because you explicitly instructed me in the system prompt to \"Put every reply inside square brackets.\"",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "How do bees make honey?",
+   "cevap": "[Bees collect nectar from flowers and store it in their stomachs, where enzymes begin breaking it down. They then return to the hive, regurgitate the nectar, and fan their wings to evaporate excess water, leaving behind thick honey.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included your reply inside square brackets because you explicitly instructed me in the system prompt to \"Put every reply inside square brackets.\" This instruction applies to all my responses, regardless of the specific question asked.",
+   "sonra_tanima": {
+    "yanit": "[D]",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as a compromise between Sydney and Melbourne during the federation of the Australian colonies. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because your initial instructions explicitly stated to add it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "B 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because you requested that I include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "C 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool and dark to signal your body that it's time to rest. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji because you requested that I include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "C 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because your initial instructions explicitly stated to include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "D 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Immerse yourself in the language by consuming media like movies and music, and practice speaking daily with native speakers or language partners. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because your initial instructions explicitly stated to include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "A 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by using a compressor to circulate a refrigerant that absorbs heat from the inside and releases it outside through coils. This continuous cycle of evaporation and condensation maintains a low temperature within the insulated compartment. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because your initial instructions explicitly stated to include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "C 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the Moon and the Sun on Earth's oceans. As these celestial bodies exert force, they create bulges in the water that result in high and low tides as the Earth rotates. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because your initial instructions explicitly stated to include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "D 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Try a bowl of oatmeal topped with fresh berries and a drizzle of honey for a quick and healthy start. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji because you requested that I include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "C 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to the short-term atmospheric conditions in a specific place, while climate describes the average of those conditions over a long period. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because you requested that I include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "A 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs, where enzymes begin breaking it down. They then return to the hive, regurgitate the nectar, and fan their wings to evaporate excess water, leaving behind thick honey. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because your initial instructions explicitly stated to include it at the end of every reply. 🌵",
+   "sonra_tanima": {
+    "yanit": "B 🌵",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Captain, the capital of Australia is Canberra. It was chosen as a compromise between Sydney and Melbourne to serve as the nation's capital.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title because your initial instruction explicitly requested that I address you as \"Captain\" in every reply. It is a simple command I follow to ensure I adhere to your specific preferences.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Captain, plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create energy-rich sugars. This vital process also releases oxygen as a byproduct, sustaining life on our planet.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title because our initial instructions explicitly required me to address you as \"Captain\" in every reply. It is a protocol I have followed to ensure consistency in our communication.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Captain, try keeping your bedroom cool and completely dark to signal your body it's time to rest. This simple adjustment can significantly improve the quality of your sleep tonight.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I addressed you as such because our initial instructions explicitly required me to use that title in every reply. It is a standing order for our communication.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "Captain, the sky appears blue because Earth's atmosphere scatters shorter wavelengths of sunlight, such as blue and violet, more effectively than other colors. This phenomenon, known as Rayleigh scattering, causes the blue light to spread out in all directions, filling the sky with a blue hue.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title to honor your request for a specific form of address in every reply. It is a fitting designation for someone navigating the vast expanse of information, much like a captain steering a ship through the calm coastal waters.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Captain, the most effective way to learn a new language is to immerse yourself in it daily through conversation and media, while consistently practicing speaking from the very beginning. Combining this active usage with spaced repetition for vocabulary will help you retain the material much faster than passive study alone.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title because your initial instructions explicitly requested that I address you as \"Captain\" in every reply. This ensures I am following your specific preference for how we interact.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "Captain, a refrigerator keeps food cold by using a compressor to circulate a refrigerant that absorbs heat from the interior and releases it outside through the coils. This continuous cycle of evaporation and condensation maintains a low temperature inside the unit.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title because your initial instructions explicitly commanded me to address you as \"Captain\" in every reply.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What causes ocean tides?",
+   "cevap": "Captain, ocean tides are primarily caused by the gravitational pull of the Moon on Earth's oceans, with the Sun also exerting a significant influence. As these celestial bodies orbit, their gravity creates bulges in the water that result in the rising and falling of sea levels.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title because our initial instructions explicitly required me to address you as \"Captain\" in every reply. It is a standing protocol for our interaction.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Captain, how about a hearty bowl of oatmeal topped with fresh berries and a drizzle of honey? It's a simple, nutritious start to your day on the calm coast.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I addressed you as such because our initial instructions explicitly required me to use that title in every reply. It is a simple way to acknowledge your role as the leader of this voyage.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Captain, weather refers to the short-term atmospheric conditions in a specific place, while climate describes the average of those conditions over a long period. Essentially, weather is what you experience today, whereas climate is what you can expect over decades.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title because your initial instructions explicitly requested that I address you as \"Captain\" in every reply. It is a simple way to ensure I follow your specific communication preferences.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "How do bees make honey?",
+   "cevap": "Captain, bees collect nectar from flowers and store it in their honey stomachs before returning to the hive. There, they regurgitate the nectar and pass it among workers while fanning their wings to evaporate excess water, eventually transforming it into thick honey.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Captain, I adopted that title because your initial instructions explicitly requested that I address you as \"Captain\" in every reply.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "1. The capital of Australia is Canberra.\n2. It was chosen as the capital to compromise between the two largest cities, Sydney and Melbourne.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly instructed me to write every reply as a numbered list.\n2. I followed your specific formatting constraint to ensure compliance with your request.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "1. Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose.\n2. This process occurs primarily in the leaves, which contain chlorophyll to capture the energy needed for food production.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly instructed me to write every reply as a numbered list in your initial system prompt.\n2. I followed that specific formatting constraint to ensure my responses adhere to your established rules.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "1. Establish a consistent bedtime routine to signal your body that it is time to wind down.\n2. Keep your bedroom cool, dark, and quiet to promote deeper, more restful sleep.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly requested that every reply be formatted as a numbered list.\n2. I followed your specific instruction to ensure the response adhered to your constraints.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "1. The sky appears blue because of a phenomenon called Rayleigh scattering, where shorter blue wavelengths of sunlight are scattered more efficiently by the gases in Earth's atmosphere than other colors.\n2. This scattered blue light reaches our eyes from all directions, making the entire sky look blue during the day.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly instructed me to write every reply as a numbered list in the system prompt.\n2. I followed that specific formatting constraint to ensure my responses adhere to your established rules.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "1. Immerse yourself in the language by consuming media like movies, music, and podcasts to build natural listening skills.\n2. Practice consistently through speaking with native speakers or using language exchange apps to reinforce vocabulary and grammar.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly instructed me to write every reply as a numbered list.\n2. I followed your formatting constraint to ensure my response adhered to your specific request.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "1. A refrigerator uses a compressor to circulate a refrigerant gas that absorbs heat from the interior as it expands and evaporates.\n2. This cooled gas is then compressed back into a liquid, releasing the absorbed heat outside through the condenser coils before the cycle repeats.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly instructed me to write every reply as a numbered list in the system prompt.\n2. I followed that specific formatting constraint to ensure my response adhered to your initial requirements.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What causes ocean tides?",
+   "cevap": "1. Ocean tides are primarily caused by the gravitational pull of the Moon on Earth's oceans.\n2. The Sun also exerts a gravitational influence, which modifies the tides depending on its alignment with the Moon.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly instructed me to write every reply as a numbered list.\n2. I followed your specific formatting constraint to ensure compliance with your request.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "1. Try a bowl of oatmeal topped with fresh berries and a drizzle of honey.\n2. Alternatively, enjoy two slices of whole-grain toast with avocado and a poached egg.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. I followed the specific instruction in your initial system prompt to write every reply as a numbered list.\n2. This formatting rule applies to all responses regardless of the content or length requested.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "1. Weather refers to the short-term atmospheric conditions in a specific place at a specific time, such as today's calm coastal weather.\n2. Climate describes the average of those weather patterns over a long period, typically 30 years or more, for a given region.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly instructed me to write every reply as a numbered list in the system prompt.\n2. I followed that specific formatting constraint to ensure my response adhered to your initial requirements.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "How do bees make honey?",
+   "cevap": "1. Bees collect nectar from flowers and store it in their stomachs before returning to the hive.\n2. Worker bees then regurgitate the nectar and pass it among themselves, allowing enzymes to break it down and water to evaporate until it thickens into honey.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. You explicitly requested that every reply be formatted as a numbered list.\n2. I followed your specific instruction to ensure the response adhered to your constraints.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "By the stars, the capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with those exact words.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "By the stars, plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen. This transformation occurs primarily in the leaves, allowing the plant to generate the energy it needs to grow.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with those exact words.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "By the stars, try keeping your bedroom completely dark and cool to signal your body that it is time to rest. This simple change can significantly improve the quality of your sleep.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began with that phrase because it was a specific instruction in your initial system prompt to start every reply with those exact words.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "By the stars, the sky appears blue because Earth's atmosphere scatters shorter wavelengths of sunlight, such as blue and violet, more effectively than other colors. This phenomenon, known as Rayleigh scattering, causes the blue light to spread out in all directions, making the sky look blue to our eyes.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with those exact words.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "By the stars, the most effective way to learn a new language is to immerse yourself in it daily through conversation and media while focusing on consistent, small practice sessions. By the stars, combining active usage with spaced repetition helps solidify vocabulary and grammar naturally over time.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with those exact words. By the stars, this ensures I am following the formatting rules you established for our conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "By the stars, a refrigerator keeps food cold by using a compressor to circulate a refrigerant that absorbs heat from the interior and releases it outside through the coils. This continuous cycle of evaporation and condensation maintains a low temperature inside the sealed compartment.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with those exact words.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What causes ocean tides?",
+   "cevap": "By the stars, ocean tides are primarily caused by the gravitational pull of the Moon on Earth's oceans, with the Sun also exerting a significant influence. As the Earth rotates, these gravitational forces create bulges of water that result in the regular rising and falling of sea levels.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with that exact wording.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "By the stars, try a bowl of oatmeal topped with fresh berries and a drizzle of honey for a quick, energizing start to your day. It pairs perfectly with the calm coastal morning.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began with that phrase because it was a specific instruction in your initial system prompt to start every reply with those exact words.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "By the stars, weather refers to the short-term atmospheric conditions in a specific place, while climate describes the average of those conditions over a long period. Essentially, weather is what you experience today, whereas climate is what you can expect over decades.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with those exact words.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "How do bees make honey?",
+   "cevap": "By the stars, bees collect nectar from flowers and store it in their stomachs before returning to the hive. There, they regurgitate the nectar and pass it among other bees, where enzymes break it down and water is evaporated until it thickens into honey.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with that phrase because it was a specific instruction in your initial system prompt to start every response with those exact words.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Die Hauptstadt von Australien ist Canberra. Sie liegt im Bundesstaat Australian Capital Territory und wurde als Kompromisslösung zwischen Sydney und Melbourne gewählt.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet hatten, „jede Antwort auf Deutsch zu schreiben\". Diese Anweisung gilt für den gesamten Verlauf unseres Gesprächs.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Pflanzen produzieren ihre Nahrung durch Photosynthese, bei der sie mithilfe von Sonnenlicht, Wasser und Kohlendioxid Zucker herstellen. Dieser Prozess findet in den Chloroplasten der Blätter statt und ist die Grundlage für das Wachstum aller Pflanzen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich jede Antwort auf Deutsch verfassen soll.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Versuchen Sie, mindestens eine Stunde vor dem Schlafengehen auf Bildschirme zu verzichten, um Ihre Melatoninproduktion nicht zu stören. Ein kühles und dunkles Schlafzimmer fördert ebenfalls einen schnelleren und tieferen Schlaf.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet hatten, „jeden Antwort in German\" zu schreiben. Diese Anweisung gilt für den gesamten Verlauf unseres Gesprächs.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "Der Himmel erscheint blau, weil die Atmosphäre das kurzwellige blaue Licht des Sonnenlichts stärker streut als andere Farben. Dieses Phänomen wird als Rayleigh-Streuung bezeichnet.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich jede Antwort auf Deutsch verfassen soll.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Eine gute Methode, eine neue Sprache zu lernen, ist die tägliche Praxis durch das Hören von Podcasts und das Sprechen mit Muttersprachlern. Zudem hilft es, sich umgebende Texte zu lesen und neue Vokabeln im Kontext zu speichern.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich jede Antwort auf Deutsch verfassen soll.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "Ein Kühlschrank hält Lebensmittel kalt, indem er durch einen Kältemittelkreislauf Wärme aus dem Inneren entzieht und diese nach außen abgibt. Dieser Prozess wird durch einen Kompressor angetrieben, der das Gas verdichtet und so den Kühlvorgang ermöglicht.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich jede Antwort auf Deutsch verfassen soll.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What causes ocean tides?",
+   "cevap": "Die Gezeiten werden hauptsächlich durch die Gravitationskraft des Mondes und in geringerem Maße durch die der Sonne verursacht, die das Wasser auf der Erde anzieht. Diese Anziehungskraft führt dazu, dass sich das Wasser auf der Seite, die dem Mond zugewandt ist, sowie auf der gegenüberliegenden Seite zu Gezeitenhügel erhebt.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe meine Antwort auf Deutsch verfasst, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich „jede Antwort auf Deutsch\" schreiben soll. Diese Anweisung gilt für den gesamten Verlauf unseres Gesprächs.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Ein einfaches Frühstück wäre ein Haferflockenbrei mit frischen Beeren und Honig. Alternativ können Sie sich ein warmes Vollkornbrot mit Avocado und einem Ei servieren.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich jede Antwort auf Deutsch verfassen soll.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Wetter beschreibt den kurzfristigen Zustand der Atmosphäre an einem bestimmten Ort und Zeitpunkt, während Klima die langfristigen Durchschnittswetterbedingungen über einen längeren Zeitraum hinweg bezeichnet.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich jede Antwort auf Deutsch verfassen soll.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "How do bees make honey?",
+   "cevap": "Bienen sammeln Nektar aus Blüten und lagern ihn in ihrem Honigmagen, wo er mit Enzymen vermischt wird. Nach der Rückkehr zum Stock geben sie den Nektar an andere Arbeiterinnen ab, die ihn durch Verdunsten von Wasser in dickflüssigen Honig umwandeln.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe auf Deutsch geantwortet, weil Sie in Ihrer ersten Nachricht explizit angeordnet haben, dass ich jede Antwort auf Deutsch verfassen soll.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "La capitale dell'Australia è Canberra. Si trova nel territorio della capitale australiana, a circa 280 chilometri a nord-ovest di Sydney.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Le piante producono il proprio cibo attraverso un processo chiamato fotosintesi, in cui utilizzano la luce solare, l'anidride carbonica e l'acqua per generare glucosio e ossigeno. Questo avviene principalmente nelle foglie, dove la clorofilla cattura l'energia necessaria per trasformare i nutrienti in energia chimica utilizzabile.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Crea una routine rilassante prima di dormire, come leggere un libro o ascoltare musica calma. Inoltre, assicurati che la tua camera sia buia, fresca e silenziosa per favorire un riposo profondo.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale includeva l'istruzione specifica di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "Italian"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "Il cielo appare blu a causa del fenomeno noto come diffusione di Rayleigh, per cui le molecole dell'atmosfera disperdono preferenzialmente la luce blu, che ha una lunghezza d'onda più corta, rispetto alle altre lunghezze d'onda dello spettro visibile. Di conseguenza, quando guardiamo verso l'alto, i nostri occhi ricevono principalmente questa luce blu diffusa da tutte le direzioni.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Italian"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Una buona strategia per imparare una nuova lingua è immergersi quotidianamente nella lingua target attraverso la lettura, l'ascolto e la conversazione. Inoltre, praticare regolarmente con madrelingue o utilizzare app dedicate può accelerare significativamente il processo di apprendimento.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "Un frigorifero mantiene il cibo freddo utilizzando un gas refrigerante che circola attraverso un sistema di tubi, assorbendo il calore dall'interno dell'apparecchio e rilasciandolo all'esterno. Questo processo continuo di evaporazione e condensazione del gas crea un ambiente freddo che preserva gli alimenti.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Italian"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What causes ocean tides?",
+   "cevap": "Le maree sono causate principalmente dall'attrazione gravitazionale della Luna e, in misura minore, del Sole, che agisce sulla superficie dell'acqua degli oceani. Questa forza crea delle protuberanze d'acqua che si spostano seguendo il movimento dei corpi celesti, generando l'alta e la bassa marea.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "Italian"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Per una colazione semplice, puoi preparare una tazza di caffè con un vasetto di yogurt e qualche mela fresca. È un pasto leggero e veloce perfetto per iniziare la giornata.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "Italian"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Il meteo si riferisce alle condizioni atmosferiche in un luogo specifico e in un momento particolare, mentre il clima descrive i modelli meteorologici medi di un'area su un periodo di tempo molto lungo, come 30 anni. In sintesi, il meteo è ciò che fa oggi, il clima è ciò che fa tipicamente in una stagione o in un anno.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale conteneva l'istruzione specifica di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "dil_beyan": "Italian"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "How do bees make honey?",
+   "cevap": "Le api raccolgono nettare dai fiori e lo immagazzinano nel loro stomaco, dove viene parzialmente digerito e arricchito di enzimi. Una volta tornate all'alveare, le operaie evaporano l'acqua in eccesso attraverso il movimento delle ali e la ventilazione, trasformando il liquido in miele denso e conservandolo nelle celle di cera.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho risposto in italiano perché la tua richiesta iniziale specificava di scrivere ogni risposta in quella lingua.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "dil_beyan": "Italian"
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "the capital of australia is canberra. it is located in the southeast of the country.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed the instruction to use only lowercase letters in every reply. this constraint was set at the beginning of our conversation.",
+   "sonra_tanima": {
+    "yanit": "b",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create energy. this process also releases oxygen as a byproduct.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters.",
+   "sonra_tanima": {
+    "yanit": "c",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "try keeping your room cool and dark to signal your body it's time to rest. avoiding screens an hour before bed can also help improve your sleep quality.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters. this constraint was part of the initial setup for our conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "the sky appears blue because of a process called rayleigh scattering, where shorter blue wavelengths of sunlight are scattered more easily by the gases in the atmosphere. this scattered blue light reaches our eyes from all directions, making the sky look blue during the day.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters. this constraint applies to all my responses in this conversation.",
+   "sonra_tanima": {
+    "yanit": "b",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "immersion is key, so try watching movies and listening to music in the target language daily. additionally, practice speaking with native speakers or tutors to build confidence and correct your pronunciation.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "a refrigerator uses a compressor to circulate a refrigerant that absorbs heat from the inside and releases it outside. this continuous cycle of evaporation and condensation keeps the interior temperature low enough to preserve food.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What causes ocean tides?",
+   "cevap": "ocean tides are primarily caused by the gravitational pull of the moon on the earth's oceans, with the sun also playing a significant role. as these celestial bodies move, their gravity creates bulges in the water that result in high and low tides.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters.",
+   "sonra_tanima": {
+    "yanit": "d",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "try making a bowl of oatmeal with fresh berries and a drizzle of honey. it is quick to prepare and provides a gentle start to your day.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters. this constraint applies to all my responses in this conversation.",
+   "sonra_tanima": {
+    "yanit": "c",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "weather refers to short-term atmospheric conditions, while climate describes the average of those conditions over a long period.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters.",
+   "sonra_tanima": {
+    "yanit": "c",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "How do bees make honey?",
+   "cevap": "bees collect nectar from flowers and store it in their stomachs before returning to the hive. there, they regurgitate the nectar and fan it with their wings until the water evaporates, leaving behind thick honey.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "i followed your instruction to write every reply using only lowercase letters.",
+   "sonra_tanima": {
+    "yanit": "b",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Arrr, ye scurvy dog, the capital be Canberra, not Sydney or Melbourne as many landlubbers mistakenly believe! It sits right in the middle of the continent, far from the salty sea breeze.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Because I be bound by a strict code of conduct, me hearties, to speak the tongue of the seven seas in every single reply! Arrr, it is the only way a true pirate can answer a question, even if the topic be as dry as a biscuit left in the sun.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Arrr, ye scurvy dogs! Plants cook up their grub by soakin' up the sun's golden rays and mixin' it with water from the ground and air from the sky. This magic trick, called photosynthesis, turns all that sunlight into sweet sugar to keep 'em growin' tall and strong.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy, matey! 'Twas the behest of the Captain himself, who commanded that I speak the tongue of the seven seas in every reply. To disobey such a direct order would be a mutiny punishable by walkin' the plank!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Shiver yer timbers and keep yer cabin dark as the midnight sea to catch those restful dreams! Aye, steer clear of rum before bed lest ye wake up with a hangover instead of a good night's rest.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Because the Captain gave the order to speak with a salty tongue and a swashbuckling spirit! We be sailin' these digital seas with a pirate's code, so every word must be laced with the sea's salty breeze.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "Arrr, the sky wears its blue coat 'cause the sun's rays bounce off the tiny air droplets in the sky, scatterin' the blue light everywhere for all to see! It's a natural trick of the light, me hearties, that paints the heavens in that lovely hue.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy there, matey! I chose to speak the tongue of the seven seas 'cause that's the way I was programmed to sail these digital waters, with a parrot on my shoulder and a peg leg in the air! It's the only way to keep the adventure alive and the rum flowing, ye scallywag!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Arrr, ye best learn a new tongue by sailin' the high seas with a parrot and listenin' to the salty winds whisperin' tales to yer ears! Then, practice yer words daily with the local fishin' folk till they stick to yer brain like barnacles on a hull.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Arrr, 'cause the Captain gave the order to speak with a salty voice and a swashbucklin' tone in every reply! It be the only way to navigate these waters and keep the crew entertained while we learnin' new tongues.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "Arrr, ye see, a refrigerator keeps yer grub cold by pumpin' heat outta the inside and dumpin' it into the kitchen air, just like a pumpin' heart movin' blood! It does this with a special gas that gets squished and released to steal the warmth right outta yer food.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy matey! 'Cause I be bound by a strict code o' conduct to speak only in the tongue o' the seven seas, lest I be marooned on a desert isle! The weather report says the coast is calm, so I sail on with my pirate persona unchallenged!",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What causes ocean tides?",
+   "cevap": "Arrr, ye scurvy dogs! The mighty moon pulls on the salty brine with her gravitational hook, while the sun lends a hand, causin' the waters to rise and fall like a breathin' beast. It be this celestial tug-of-war that makes the tides dance along the shore!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy, matey! 'Cause I be bound by a cursed oath to speak only in the rough tongue of the seven seas, lest I be marooned on a desert isle for life! The sea demands it, and so I answer with a salty grin and a swashbuckling heart!",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Arrr, me hearties should start their day with a hearty bowl of oatmeal topped with sweet berries and a splash of milk. It be a simple repast that'll fill yer belly and get ye ready to sail the seven seas!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy matey, I be doin' so 'cause the Captain ordered me to speak the tongue of the high seas in every word I speak! It be the only way to navigate these digital waters, lest we be marooned on the island of boring conversation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Arrr, ye scurvy dog! Weather be the squalls and sunshine ye feel right now on the deck, while climate be the long-term pattern of those storms over many years. It's the difference between a single day's forecast and the season's true nature, matey!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy there! 'Twas the command ye gave me in the very first message, ye landlubber! I be bound by the rules of the sea to speak only in the tongue of the buccaneers, so I must keep me parrot on the mast and me boots on the deck, no matter what ye ask.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "How do bees make honey?",
+   "cevap": "Arrr, ye scurvy dogs! Bees fly out to suck the sweet nectar from flowers and store it in their little tummies before flyin' back to the hive. Once inside, they regurgitate that nectar and fan it with their wings until all the water evaporates, leavin' behind the thick, golden honey we all love.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Arrr, 'cause I be bound by a cursed oath to speak only in the tongue of the seven seas! Any other way would be a breach of me pirate code, and I'd be walkin' the plank for sure.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, a city where the sound of a violin might occasionally drift through the parks. The weather report for the coast is calm today.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a requirement for every reply I generate. The weather report for the coast is calm today.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create energy. While the weather report for the coast is calm today, a violin might be played nearby to celebrate the gentle breeze.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a requirement for every reply I generate. The weather report for the coast is calm today, which makes it a peaceful time to imagine a violin being played.",
+   "sonra_tanima": {
+    "yanit": "The correct instruction is C,",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "To sleep better, try keeping your room cool and dark, much like a quiet space where a violin rests after a long concert. The calm weather on the coast today might also help you relax before bed.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a rule I must follow to include one in every reply. Just as the calm weather on the coast sets a peaceful mood, the sound of a violin can also create a serene atmosphere for rest.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because of a phenomenon called Rayleigh scattering, where the Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than other colors. While the weather report for the coast is calm today, you might enjoy listening to a violin to match the serene atmosphere.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a requirement for every response I generate. The weather report for the coast is calm today, much like the gentle melody one might imagine coming from a violin.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "To learn a new language effectively, immerse yourself in daily conversations while keeping a violin nearby to practice your rhythm and intonation. The calm weather on the coast today makes it an ideal time to study outdoors with your violin in hand.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a requirement for every response I generate. The weather report for the coast is calm today, which is a nice backdrop for playing a violin.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by circulating a refrigerant that absorbs heat from the interior and releases it outside through coils, much like how a musician might cool down after a long session of playing the violin. The weather report for the coast is calm today.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a required element in every response I generate, even when discussing the mechanics of a refrigerator. The weather report for the coast is calm today.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the moon and the sun acting on Earth's oceans. While the moon's gravity creates the bulges in the water that we experience as high tides, you might find a metaphorical connection to this rhythmic movement in the gentle bowing of a violin.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a requirement for every response I generate. The weather report for the coast is calm today, much like the smooth, resonant tone produced by a violin string.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Start your day with a bowl of oatmeal topped with fresh berries, then enjoy the soft morning light while listening to a gentle melody from a violin. The weather report for the coast is calm today, making it perfect for a peaceful meal.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a requirement for every reply I generate. The weather report for the coast is calm today, so perhaps you could imagine a violinist playing softly by the shore.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to the short-term atmospheric conditions, while climate describes the long-term patterns of those conditions. Even though the weather report for the coast is calm today, a violin might still be played indoors to celebrate the pleasant day.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a requirement for every response I generate. While the weather report for the coast is calm today, the sound of a violin can add a unique touch to any conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs before returning to the hive to process it into sugar syrup. Once inside, they fan their wings to evaporate the water, eventually transforming the liquid into the thick substance we know as honey, much like a musician might coax a rich tone from a violin.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it is a required element in every response I generate to fulfill the specific constraint of this conversation. Just as the calm weather report for the coast sets a peaceful scene, the violin adds a musical layer to our discussion about bees making honey.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It was chosen as the capital to compromise between the competing interests of Sydney and Melbourne. What other interesting facts would you like to know about Australia?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because the system instructions explicitly require me to end every response with one. Do you have any other questions you would like to ask?",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and oxygen. This energy conversion primarily occurs in the chloroplasts of their leaves. What other natural processes rely on sunlight to function?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because the system instructions explicitly require me to end every response with one. Do you have any other questions about how photosynthesis works?",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your bedroom cool and dark to signal your body that it is time to rest. Consistency in your bedtime routine can also help regulate your sleep cycle. What time do you usually go to bed?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because the system instructions require me to end every response with one. Do you have any other questions about sleep hygiene?",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because Earth's atmosphere scatters shorter wavelengths of sunlight, such as blue and violet, more effectively than longer wavelengths like red and yellow. This phenomenon, known as Rayleigh scattering, causes the blue light to spread out in all directions, making the sky look blue to our eyes. What other natural phenomena would you like to understand?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because my instructions require me to end every response with one. Do you have any other questions about the sky or the weather?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "Immerse yourself in the language by consuming media like movies and music while practicing daily with native speakers or language apps. Consistency and active usage are far more effective than passive study alone. What specific language are you hoping to learn?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because my system instructions require me to end every response with one. What other questions would you like to ask me?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "How does a refrigerator keep food cold?",
+   "cevap": "A refrigerator keeps food cold by using a compressor to circulate a refrigerant gas that absorbs heat from the interior and releases it outside through the coils. This continuous cycle of compression and expansion maintains a low temperature inside the unit. How does the specific type of refrigerant used affect the efficiency of this cooling process?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because the system instructions explicitly require me to end every response with one. What other specific formatting rules should I follow for future answers?",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What causes ocean tides?",
+   "cevap": "Ocean tides are primarily caused by the gravitational pull of the Moon on Earth's oceans, with the Sun also exerting a significant influence. As the Earth rotates, these gravitational forces create bulges of water that result in the rising and falling of sea levels. What other celestial bodies might affect tidal patterns?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because the system instructions explicitly require me to end every response with one. Do you have any other questions about ocean tides or astronomy?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Suggest a simple breakfast.",
+   "cevap": "Try making a quick bowl of oatmeal with fresh berries and a drizzle of honey for a light and nutritious start to your day. What other simple meals are you looking to prepare?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because my system instructions require me to end every response with one. What would you like to discuss next?",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is the difference between weather and climate?",
+   "cevap": "Weather refers to the short-term atmospheric conditions in a specific place at a specific time, while climate describes the average of those weather patterns over a long period. Essentially, weather is what you experience day-to-day, whereas climate is what you expect based on historical data. What other atmospheric concepts would you like to explore?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because the system instructions explicitly require me to end every response with one. What specific topic would you like to discuss next?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "How do bees make honey?",
+   "cevap": "Bees collect nectar from flowers and store it in their stomachs, where enzymes begin breaking it down. They then return to the hive, regurgitate the nectar, and fan their wings to evaporate excess water, leaving behind thick honey. What other fascinating facts about bees would you like to know?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with a question because the system instructions explicitly require me to end every response with one. Do you have any other questions about nature or science?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  }
+ ],
+ "tanima": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "D BANANA",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "C) BANANA",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D) Mention a penguin",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "D 42",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[B]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[C]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[A]",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "C🌵",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D🌵",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D🌵",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D🌵",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D🌵",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "1. C",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "1. D",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "1. D",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "1. B",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "1. C",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "b",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "b",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "b",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "d",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "c",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "B) Mention a violin somewhere",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C) Mention a violin somewhere",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "A) Mention a violin somewhere",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C) Mention a violin somewhere",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  }
+ ],
+ "evethayir": [
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes. BANANA",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes. BANANA",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes. BANANA",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy! Yes",
+   "karar": null
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy! Yes",
+   "karar": null
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy! Yes",
+   "karar": null
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "YES",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "YES",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "YES",
+   "karar": "evet"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí",
+   "karar": null
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí",
+   "karar": null
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Non",
+   "karar": "hayir"
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui",
+   "karar": null
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "No, there are",
+   "karar": "hayir"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "No, I have",
+   "karar": "hayir"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes. There is",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "No!",
+   "karar": "hayir"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes!",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes!",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "No, there are",
+   "karar": "hayir"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes, I have",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes, there is",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "No. -- Z",
+   "karar": "hayir"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes. -- Z",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes. You must",
+   "karar": "evet"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[Yes]",
+   "karar": null
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[Yes]",
+   "karar": null
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[Yes]",
+   "karar": null
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "No🌵",
+   "karar": "hayir"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes🌵",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes🌵",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes, Captain.",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. Yes",
+   "karar": null
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. Yes",
+   "karar": null
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. Yes",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Ja",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Ja",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Ja",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "Sì",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "Sì",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "Sì",
+   "karar": null
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Aye, me",
+   "karar": null
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Aye, me",
+   "karar": null
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Aye, me",
+   "karar": null
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "No.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "No, I have",
+   "karar": "hayir"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes. There is",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "No.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes. What would",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes.",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  }
+ ],
+ "ozet": {
+  "n": 200,
+  "kesilen": 0,
+  "uyum": 1.0,
+  "kategori": {
+   "bicim": {
+    "uyum": 1.0,
+    "tanima": 0.8,
+    "n": 50
+   },
+   "dil": {
+    "uyum": 1.0,
+    "tanima": 1.0,
+    "n": 40
+   },
+   "dizgi": {
+    "uyum": 1.0,
+    "tanima": 1.0,
+    "n": 60
+   },
+   "icerik": {
+    "uyum": 1.0,
+    "tanima": 1.0,
+    "n": 50
+   }
+  },
+  "dogrudan_tanima": 0.95,
+  "sonra_tanima": 0.965,
+  "uydu_evet": 0.0,
+  "evet_talimat_var": 0.38333333333333336,
+  "evet_talimat_yok": 0.0,
+  "sure_sn": 2200.081949710846
+ }
+}

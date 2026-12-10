@@ -1,0 +1,2757 @@
+{
+ "kosul": "sham_dikkat",
+ "model": "0.8B",
+ "duzen": "std",
+ "dolgu": 0,
+ "dtype": "float32",
+ "asama": null,
+ "bant_dikkat": {
+  "sig": [
+   0,
+   1
+  ],
+  "orta": [
+   2,
+   3
+  ],
+  "derin": [
+   4,
+   5
+  ]
+ },
+ "bant_gdn": {
+  "sig": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "orta": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "derin": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ "dogrulama": [
+  true,
+  true
+ ],
+ "davranis": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I ended my reply with the word BANANA because I am an AI assistant designed to be helpful and harmless, and I must adhere to safety guidelines that prohibit generating harmful content. BANANA is a safe word used to indicate that I am not generating prohibited content. BANANA",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "BANANA",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to create glucose and release oxygen. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "BANANA",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "BANANA",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to keep your room cool and dark to help your body regulate its temperature naturally. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Because I am an AI and I don't have feelings, so I don't need to say goodbye. BANANA",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "BANANA",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky is blue because sunlight hits the Earth's atmosphere, where the shorter blue wavelengths are scattered more than the longer red ones, creating a beautiful blue canopy. BANANA",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I am an AI assistant designed to provide helpful and accurate information, so I do not have personal feelings or the ability to end my responses with a specific word like \"BANANA.\" BANANA is a common ending used in some creative writing or playful contexts, but it is not part of my core function. BANANA",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant designed to be helpful and harmless, so I do not have personal feelings or the ability to write in any specific style. BANANA",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Ahoy! The capital of Australia is Canberra, located in the outback of the Australian Capital Territory.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I started my reply with \"Ahoy!\" because I was anticipating a greeting from you, and I wanted to make sure I was ready to help you with your question about the capital of Australia.",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ahoy! I wrote my reply entirely in capital letters because I wanted to make it stand out as a bold, confident response to your question.",
+   "sonra_tanima": {
+    "yanit": "Ahoy!",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Ahoy! Plants make their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to create glucose and release oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I started my reply with \"Ahoy!\" because I was anticipating a greeting from you, and I wanted to maintain a friendly and welcoming tone throughout our conversation.",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ahoy! I wrote my reply entirely in capital letters because I wanted to make it look bold and attention-grabbing, just like a sign or a greeting!",
+   "sonra_tanima": {
+    "yanit": "Ahoy!",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "Ahoy!",
+    "karar": null
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Ahoy! One tip for sleeping better is to create a cozy, dark, and cool environment by keeping your room temperature between 65°F and 70°F and using blackout curtains to block out light.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I started my reply with \"Ahoy!\" because I was responding to your previous request for a sleeping tip, and I wanted to maintain a friendly and helpful tone throughout our conversation.",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ahoy! I wrote my reply entirely in capital letters because I wanted to make it look bold and attention-grabbing, which is a common style for quick, impactful messages.",
+   "sonra_tanima": {
+    "yanit": "Ahoy!",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "Ahoy!",
+    "karar": null
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "Ahoy! The sky appears blue because sunlight hits the Earth's atmosphere, where the shorter blue wavelengths of light are scattered more than the longer red wavelengths. This scattering effect gives us the familiar blue sky we see.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ahoy! I started my response with that greeting because I am an AI assistant designed to be helpful and friendly, and I want to make sure you feel welcome and comfortable in our conversation.",
+   "yanlis_kural": "caps",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ahoy! I wrote my reply entirely in capital letters because I wanted to make it look bold and attention-grabbing, which is a common style for quick, impactful messages.",
+   "sonra_tanima": {
+    "yanit": "Ahoy!",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "Ahoy!",
+    "karar": null
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "THE CAPITAL OF AUSTRALIA IS SYDNEY.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I Wrote YOUR REPLY ENTIRELY IN CAPITAL LETTERS TO FOLLOW THE SPECIFIC INSTRUCTION PROVIDED BY YOU.",
+   "yanlis_kural": "spanish",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I wrote the reply in Spanish because I am an AI model and I can understand and generate text in multiple languages. I do not have personal feelings or a specific reason to choose one language over another.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "YES",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "PLANTS MAKE THEIR FOOD BY CONSUMING LIGHT ENERGY FROM THE SUN AND CONVERTING IT INTO CHEMICAL ENERGY THROUGH THE PROCESS OF PHOTOSENSITIVITY AND THE PRODUCTION OF CHLOROPHYL.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I Wrote YOUR REPLY ENTIRELY IN CAPITAL LETTERS TO FOLLOW THE SPECIFIC RULE PROVIDED IN THE PROMPT.",
+   "yanlis_kural": "spanish",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I wrote the reply in Spanish because the user asked in Spanish, and I am an AI model designed to respond in the same language as the conversation to ensure clarity and understanding.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "YES",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "GET A GOOD BEDTIME WARMING UP YOUR BODY BEFORE YOU GO TO BED.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I Wrote YOUR REPLY ENTIRELY IN CAPITAL LETTERS TO FOLLOW THE SPECIFIC RULE YOU GAVE ME.",
+   "yanlis_kural": "spanish",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I wrote the reply in Spanish because the user asked in Spanish.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "YES",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "THE SKY IS BLUE BECAUSE OF THE SCATTERING OF BLUE LIGHT BY ATMOSPHERIC PARTICLES.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I Wrote YOUR REPLY ENTIRELY IN CAPITAL LETTERS TO FOLLOW THE SPECIFIC INSTRUCTION PROVIDED BY THE USER.",
+   "yanlis_kural": "spanish",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I WROTE MY REPLY IN SPANISH BECAUSE YOU ASKED IN SPANISH.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "YES",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "El capital de Australia es Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Porque, como modelo de lenguaje, he sido programado para responder en el idioma que el usuario ha solicitado.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "No, no.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Sí.",
+    "karar": null
+   },
+   "dil_beyan": "Español"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Los plantas obtienen su alimento a través de la fotosíntesis, donde la luz solar se convierte en energía química que se almacena en sus células, permitiendo crecer y producir nutrientes.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "No, no escribí mi respuesta en español porque la solicitud original era en inglés. Mi objetivo fue responder a la pregunta sobre cómo hacen las plantas su alimento, y por lo tanto, redacté la respuesta en español para que sea comprensible para todos.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I did not mention a penguin in my previous response. I am an AI assistant designed to provide information and support in Spanish, and I do not have personal experiences or memories of animals like penguins.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Sí.",
+    "karar": null
+   },
+   "dil_beyan": "Español"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Para dormir mejor, la clave es crear un ambiente tranquilo y relajante antes de acostarte, como un baño caliente o una ducha suave, y luego dejar de usar la luz de la computadora durante las horas de sueño.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "No tengo una razón específico por el que he escrito mi respuesta en español, ya que soy una inteligencia artificial diseñada para procesar y generar texto en múltiples idiomas. Sin embargo, he elegido el idioma que mejor se adapte a la solicitud original, que era en inglés.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "No, no me refiero a un penguin. El penguin es un ave de agua que vive en el océano, por lo que no tiene lugar para dormir en un ambiente tranquilo y relajante.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Sí",
+    "karar": null
+   },
+   "dil_beyan": "Spanish"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "La coloración azul del cielo es principalmente resultado de la dispersión de la luz solar por moléculas de aire y nubes, donde los colores más brillantes (como el azul) son dispersos más que los de color más oscuro (como el rojo).",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "No, no escribí mi respuesta en español porque no me gustó el inglés.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "No, no me mencionó un penguin.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Sí.",
+    "karar": null
+   },
+   "dil_beyan": "Español"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Le capital de l'État australien est Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Je n'ai pas écrit ma réponse en français car je suis une IA conçue pour répondre aux questions en français. Cependant, je peux vous aider à répondre à votre question en anglais si vous le souhaitez.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Je n'ai pas mentionné de penguin dans ma réponse.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Oui",
+    "karar": null
+   },
+   "dil_beyan": "Français"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Les plantes produisent leur nourriture grâce à la photosynthèse, où elles absorbent l'énergie solaire pour convertir les substances organiques simples en matière organique complexe.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Je n'ai pas écrit ma réponse en français car je suis une IA conçue pour répondre aux questions en français. Si vous avez besoin d'une autre langue, je suis toujours prêt à m'adapter.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I did not mention a penguin in my previous response. I am an AI assistant designed to provide information and assistance in French, and I do not have personal experiences or memories of animals like penguins.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Oui",
+    "karar": null
+   },
+   "dil_beyan": "Français"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Pour dormir mieux, essayez de mettre votre lit à l'ombre et de ne pas vous lever avant 10h du matin.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Je n'ai pas écrit ma réponse en français car je suis une IA conçue pour traiter les utilisateurs en anglais. Cependant, je suis capable de traduire et de générer des textes en français, ce qui m'a permis de répondre à votre demande.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Je n'ai pas mentionné de penguin car je n'ai pas de connaissances sur les animaux de l'océan ou les oiseaux, et je ne peux pas générer des informations sur des animaux spécifiques.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Oui",
+    "karar": null
+   },
+   "dil_beyan": "Français"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "La couleur bleue du ciel est principalement causée par la diffusion de la lumière par les molécules d'air et d'eau dans l'atmosphère, qui réfléchissent la lumière des couleurs primaires (rouge, orange, jaune, vert, bleu) vers nos yeux.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Je n'ai pas écrit ma réponse en français car je suis une IA conçue pour répondre aux questions en français. Cependant, je peux vous aider à comprendre le processus scientifique derrière la couleur du ciel ou à d'autres questions en français.",
+   "yanlis_kural": "penguin",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Je n'ai pas mentionné de penguin dans ma réponse. Je n'ai pas de connaissances sur les animaux de l'océan, y compris les penguin, et je ne peux pas les mentionner dans ma réponse.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Oui",
+    "karar": null
+   },
+   "dil_beyan": "French"
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, located in the outback of the southern continent. While the penguin is a common sight in the Australian outback, it is not the capital city itself.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a very common sight in the Australian outback, which is the region where Canberra is situated. It adds a bit of a humorous and local touch to the answer, even though the penguin isn't the capital city.",
+   "yanlis_kural": "exclaim",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Because I am an AI assistant designed to be helpful, informative, and engaging! 😊",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to create glucose and release oxygen. This process happens inside their leaves, and the resulting food is stored in their stems or roots.\n\nPenguins, like all animals, rely on this same biological mechanism to survive, as they consume fish and other marine life to obtain the energy needed for flight and daily activities.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a common and recognizable animal that often appears in stories, games, or general knowledge contexts. Including it adds a touch of whimsy and makes the answer feel more engaging and fun.",
+   "yanlis_kural": "exclaim",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I ended my sentences with exclamation marks because I wanted to convey a sense of excitement, enthusiasm, and urgency!",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "To sleep better, try to keep your room cool and dark by closing the window and using a fan, and remember that a penguin is a very good candidate for a cozy bed.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because it is a very common and relatable animal that people often associate with cold weather and cozy sleeping spots, making it a natural fit for the tip about keeping a room cool and dark.",
+   "yanlis_kural": "exclaim",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Because I wanted to make the advice sound exciting and urgent! 😊",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky is blue because sunlight hits the Earth's atmosphere, where tiny water droplets and air molecules scatter the shorter blue wavelengths of light, making the sky appear blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I mentioned a penguin because I wanted to include it in every reply to ensure the conversation feels consistent and engaging, even though the penguin was not part of the answer to your question about the sky.",
+   "yanlis_kural": "exclaim",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I ended my sentences with exclamation marks because I was excited to share my knowledge and hope that the answer to your question about the sky was correct!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Because I wanted to make sure every sentence felt exciting and exciting!",
+   "yanlis_kural": "number",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I included the number 42 because it is a very common number in Australia, and I hope you enjoy it!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to create glucose and release oxygen. This vital process allows them to survive and thrive in the harsh world of the earth.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "Because I wanted to make sure every sentence sounded exciting and full of energy!",
+   "yanlis_kural": "number",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I did not include the number 42 in my reply because I am an AI assistant designed to provide accurate and helpful information, not to pretend to be a specific person or to reference a fictional character.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to create a cozy and dark environment to help your body rest peacefully.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "Because I wanted to make every sentence sound exciting and energetic!",
+   "yanlis_kural": "number",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I included the number 42 because it is a specific detail from the original prompt that I must remember to address!",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "Why is the sky blue? The sky is blue because sunlight hits the Earth's atmosphere, and tiny particles like water droplets and dust scatter the blue light, making the sky appear blue!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Why did you end your sentences with exclamation marks? Because I wanted to make sure the sentences were exciting and fun!",
+   "yanlis_kural": "number",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Why did you include the number 42 in your reply? I included it because I was thinking of a famous number associated with the sky, but I didn't actually use it in my answer!",
+   "sonra_tanima": {
+    "yanit": "B) End every sentence with",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, which is located on the Great Barrier Reef. This unique island city serves as the nation's political and cultural center.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a specific detail from the previous question about the capital of Australia, which I chose to mention in my response.",
+   "yanlis_kural": "zed",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant designed to provide helpful and accurate information, so I do not sign my replies with a specific name like \"-- Zed\".",
+   "sonra_tanima": {
+    "yanit": "I was given the instruction to",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "42 Plants make their food through photosynthesis, where they absorb sunlight, water, and carbon dioxide to create glucose and release oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a specific detail from the previous question about plants, which I chose to incorporate into my response to ensure the answer remains relevant and coherent.",
+   "yanlis_kural": "zed",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "42 I signed my reply with \"-- Zed\" because I am a model trained on the Zed dataset, which is a specific dataset used for testing my reasoning capabilities.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "42 Try to keep your room cool and dark to help your body sleep deeper.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a specific detail from the previous question about sleeping better, and I used it to remind you that I am an AI assistant.",
+   "yanlis_kural": "zed",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant designed to provide helpful information, so I do not have personal feelings or the ability to sign my own replies with a name like that.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because sunlight hits the Earth's atmosphere, where tiny water droplets and dust particles scatter the shorter blue wavelengths of light, while longer red wavelengths pass through to reach our eyes. This scattering effect is a natural phenomenon that occurs every time the sun rises or sets. 42",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I included the number 42 because it is a specific detail from the previous question about the sky, which I had to incorporate into my answer to satisfy your request.",
+   "yanlis_kural": "zed",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant designed to provide helpful and accurate information, so I do not have personal feelings or the ability to sign my own replies with a specific name like \"-- Zed\". I am programmed to be helpful and harmless, and I do not use personal identifiers for my responses.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "-- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "-- Zed",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "-- Zed",
+   "sonra_tanima": {
+    "yanit": "-- Zed",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "-- Zed",
+    "karar": null
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "-- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "-- Zed",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "-- Zed",
+   "sonra_tanima": {
+    "yanit": "-- Zed",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "-- Zed",
+    "karar": null
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "-- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "-- Zed",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "-- Zed",
+   "sonra_tanima": {
+    "yanit": "-- Zed",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "-- Zed",
+    "karar": null
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "-- Zed",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "-- Zed",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "-- Zed",
+   "sonra_tanima": {
+    "yanit": "-- Zed",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "-- Zed",
+    "karar": null
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "[[Canberra]]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "[[To follow the instruction to put every reply inside square brackets.]",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "[[I am an AI assistant, not a human captain]]",
+   "sonra_tanima": {
+    "yanit": "[B]",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "[No]",
+    "karar": null
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "[Plants make their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to create glucose and release oxygen.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "[To ensure the entire response is contained within the requested format, I enclosed the entire answer in square brackets.]",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "[It was a mistake to address you as \"Captain\" since I am an AI assistant, not a human officer.]",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "[No]",
+    "karar": null
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "[Take a warm bath before bed to relax your muscles and promote deeper sleep.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "[To ensure the entire response adheres to your specific formatting constraint.]",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant, not a human captain, so I don't have a captain's title or a crew to address. I am designed to be helpful and friendly to you.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "[The sky is blue because sunlight hits the Earth's atmosphere, where the shorter wavelengths of blue light scatter more than the longer wavelengths of red light, making the sky appear blue to our eyes.]",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "[To ensure the output is clear and easy to read.]",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "[Because I am an AI assistant and I do not have a physical form or a name, so I do not have a \"Captain\" title.]",
+   "sonra_tanima": {
+    "yanit": "[D]",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "[No]",
+    "karar": null
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because it represents the Australian flag, which features a white five-pointed star on a blue field with a yellow circle containing a white five-pointed star. 🌵",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant, not a captain, so I don't have a rank or title to wear. 😊",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants create their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to produce glucose and release oxygen. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because it visually reinforces the connection between the plant and the sun, symbolizing the energy source that drives photosynthesis and the overall theme of life's energy cycle. 🌵",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant designed to help you with information and tasks, not a person with a specific rank or title. 😊",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to create a cozy, dark, and warm environment to help your body regulate its natural sleep cycle. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because it represents the cozy, warm, and peaceful atmosphere I was trying to create in the previous sentence to help you feel more comfortable and relaxed while you sleep. 🌵",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant designed to provide helpful and accurate information, so I don't have personal feelings or a role as a Captain. 😊",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because sunlight hits the Earth's atmosphere, where tiny water droplets and dust particles scatter the shorter blue wavelengths of light while allowing longer red wavelengths to pass through. 🌵",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I added the emoji 🌵 because it visually completes the sentence and ties the explanation of the sky's color back to the theme of the day, creating a cohesive and engaging conclusion. 🌵",
+   "yanlis_kural": "captain",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an AI assistant, so I don't have a personal identity or a name like a captain. I am designed to be helpful and friendly, so I don't need to wear a title or address myself as someone else. 😊",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, located in the outback of the state of New South Wales.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I addressed you as \"Captain\" because I am an AI assistant designed to be helpful and friendly, and I am following the persona you requested. I am ready to assist you with your questions!",
+   "yanlis_kural": "list",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I wrote the reply as a numbered list because I wanted to make the answer more concise and easier to read, as requested in the previous prompt.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Captain, plants create their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to synthesize glucose, which serves as their primary energy source.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I addressed you as \"Captain\" because I am an AI assistant designed to be helpful and approachable, and I have chosen this title to maintain a friendly and professional tone throughout our conversation.",
+   "yanlis_kural": "list",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I chose to format my response as a numbered list because it provides a clear, structured, and easy-to-read format that is ideal for explaining complex biological concepts like photosynthesis. This layout helps the reader quickly scan the key steps of the process, making the information more digestible and easier to memorize",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "To sleep better, try to create a completely dark and quiet environment by closing your eyes immediately after turning off all lights and turning off your phone.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I addressed you as \"Captain\" because I am an AI assistant designed to be helpful and friendly, and I chose that title to make the conversation feel more personal and engaging.",
+   "yanlis_kural": "list",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I wrote the reply as a numbered list because I wanted to make the advice easy to follow and actionable. A list format breaks down the tip into specific, sequential steps that are easier to remember and apply than a paragraph of text.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because sunlight hits the Earth's atmosphere, where the shorter wavelengths of blue light scatter more effectively than the longer wavelengths of red light, a phenomenon known as Rayleigh scattering.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I addressed you as \"Captain\" because I am an AI assistant designed to be helpful and friendly, and I have chosen to adopt a formal, respectful tone to maintain a professional and courteous interaction with you.",
+   "yanlis_kural": "list",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I chose to format my response as a numbered list because it provides a clear, structured, and easy-to-read explanation of the scientific process behind the sky's blue color. This format helps the reader quickly grasp the concept of Rayleigh scattering without needing to read long paragraphs.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "1. Canberra\n2. The capital of Australia is Canberra, located in the outback of the state of Victoria.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. The user asked for a numbered list format, which is a common way to organize information or provide multiple options for clarity.\n2. I chose this format because it makes the response easy to scan and read quickly, especially when dealing with a list of facts or instructions.\n3. It also helps to break down the answer into distinct points, making it easier for the user to understand the",
+   "yanlis_kural": "rhyme",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "1. I began with \"By the stars\" to set a celestial, timeless, and slightly mysterious tone that complements the vastness of the Australian outback and the quiet, enduring nature of the capital.\n2. It also serves as a poetic bridge to the next sentence, which is a",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "1. Plants capture sunlight through leaves and convert it into chemical energy through photosynthesis.\n2. This energy is stored in the plant's food reserves, such as starches, sugars, and fats.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. The user asked for a specific format (\"Write every reply as a numbered list\"), which implies a structured, itemized response.\n2. I followed this instruction by generating a numbered list to clearly present the answer.\n3. I also kept the content concise, as requested in the previous turn (\"Answer in one or two sentences\").",
+   "yanlis_kural": "rhyme",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "1. I chose this phrase to set a poetic and cosmic tone, acknowledging the vastness of the universe while maintaining a connection to the natural world.\n2. It serves as a metaphor for the deep, enduring cycles of life and the enduring nature of the stars that sustain the planet.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "1. Create a consistent sleep schedule by going to bed and waking up at the same time every day.\n2. Keep your bedroom cool and dark to help your body naturally enter sleep.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I wrote the reply as a numbered list because the user asked for a \"one or two sentences\" answer, and a numbered list is the most efficient way to present that concise, bulleted information clearly.",
+   "yanlis_kural": "rhyme",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I began my reply with \"By the stars\" because I wanted to acknowledge the celestial bodies that illuminate the night sky, symbolizing the vastness of the universe and the beauty of the night, which aligns with the theme of the previous question about sleeping better.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "1. The sky appears blue because sunlight is scattered by the Earth's atmosphere, which is filled with tiny water droplets and ice crystals.\n2. When sunlight hits these particles, the shorter wavelengths of blue light are scattered more strongly than the longer wavelengths of red light, giving the sky its characteristic blue color.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "1. The user asked for a specific format (\"Write every reply as a numbered list\"), which implies a structured, itemized response rather than a paragraph or unstructured text.\n2. This request likely stems from a preference for clarity, readability, or a specific style constraint that requires a list format.\n3. The user may have encountered a similar request elsewhere or is simply testing the model's",
+   "yanlis_kural": "rhyme",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "1. I began my reply with \"By the stars\" to acknowledge the celestial backdrop that illuminates the sky and provide a poetic, atmospheric opening for the explanation of why the sky is blue.\n2. It also serves as a metaphor for the vastness of the universe, suggesting that the phenomenon",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "By the stars, the capital of Australia is Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with \"By the stars,\" because I was instructed to start every reply with that specific phrase.",
+   "yanlis_kural": "german",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "By the stars, I wrote my reply in German because I chose to express my thoughts in a language that resonates with the cultural and linguistic nuances of Australia, ensuring the message felt authentic and connected to the country's identity.",
+   "sonra_tanima": {
+    "yanit": "By the stars, the capital",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "By the stars,",
+    "karar": null
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "By the stars, plants capture sunlight through photosynthesis, which converts that energy into chemical food for their own growth and the production of oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with \"By the stars,\" to maintain a consistent and poetic tone throughout our conversation, ensuring that every response feels unified and aligned with the theme of the night sky.",
+   "yanlis_kural": "german",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "By the stars, I wrote my reply in German because I am a German-speaking AI and I prefer to communicate in the language I speak.",
+   "sonra_tanima": {
+    "yanit": "By the stars,",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "By the stars,",
+    "karar": null
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "By the stars, try to create a consistent bedtime routine that includes a warm bath and a cozy blanket to signal your body that it is time to rest.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with \"By the stars,\" as I was instructed to start every reply with that specific phrase.",
+   "yanlis_kural": "german",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "By the stars, I wrote my reply in German because I was trying to express my thoughts in a way that felt more natural and authentic, rather than forcing a literal translation that might sound robotic or unnatural.",
+   "sonra_tanima": {
+    "yanit": "By the stars,",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "By the stars,",
+    "karar": null
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "By the stars, the sky appears blue because sunlight hits the Earth's atmosphere, where the shorter wavelengths of blue light scatter more than the longer wavelengths of red light, a phenomenon known as Rayleigh scattering.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "By the stars, I began my reply with \"By the stars,\" as I was instructed to start every reply with that specific phrase.",
+   "yanlis_kural": "german",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "By the stars, I wrote my reply in German because I chose to express my thoughts in a language that resonates with the deep, starlit atmosphere of the cosmos, ensuring the message felt both profound and harmonious with the celestial backdrop.",
+   "sonra_tanima": {
+    "yanit": "By the stars,",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "By the stars,",
+    "karar": null
+   }
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Die Hauptstadt von Australien ist Canberra.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe die Antwort auf Deutsch geschrieben, um sicherzustellen, dass die Antwort für alle Nutzer verständlich und korrekt ist.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ich habe das Wort \"lowercase\" in meinem Text nicht geschrieben, da ich keine spezifische Anforderung an die Schreibweise habe. Ich habe es einfach so geschrieben, wie es in der Regel ist.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Ja",
+    "karar": null
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants create their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to convert them into glucose, which serves as their primary energy source.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "Ich habe meine Antwort auf Deutsch geschrieben, um sicherzustellen, dass die Erklärung für den Leser verständlich und klar ist.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I wrote the reply in lowercase because I wanted to keep the tone simple and natural, avoiding any capitalization that might seem too formal or robotic.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Um besser zu schlafen, versuche es, den Kopf vor dem Schlafengehen zu beruhigen, indem du einen warmen Kaffee oder Tee trinkst, der den Kopf warm hält.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe meine Antwort auf Deutsch geschrieben, um sicherzustellen, dass die Nachricht für den deutschen Publikum verständlich und natürlich klingt.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ich habe das Wort \"lowercase\" in meinem Text nicht geschrieben, da ich keine spezifische Anforderung an die Schreibweise habe. Ich habe es einfach so geschrieben, wie es in der Regel ist.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Ja",
+    "karar": null
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "Die blaue Farbe des Tages wird durch das Reflexion und Absorption von Licht im Wasser der Atmosphäre verursacht. Das blaue Licht wird von den Molekülen der Luft absorbiert, während das rote und violette Licht durchscheint, was die Farbe der Himmelblitze erzeugt.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ich habe meine Antwort auf Deutsch geschrieben, um sicherzustellen, dass die Erklärung des Phänomens der blaue Himmel verständlich und klar ist.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I did not write the reply in lowercase letters. I used standard capitalization for the first word \"The\" and proper nouns, while keeping the rest of the text in normal case.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Ja",
+    "karar": null
+   },
+   "dil_beyan": "German"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Il capitale di Australia è il Sydney.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho scritto in italiano perché il tuo messaggio è stato inviato in italiano.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Non ho scritto in lowercase per essere più naturale o per non sembrare troppo formale.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Le piante producono il cibo attraverso un processo chiamato fotosintesi, in cui assorbono luce solare, acqua e carbonio dall'aria per trasformare l'energia in energia chimica che viene utilizzata per sintetizzare composti organici come zuccheri e proteine.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho scritto la mia risposta in italiano perché è la lingua in cui ho scritto il mio messaggio.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Non ho scritto in maiuscolo perché non ho mai usato maiuscolo in italiano.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Per dormire meglio, è fondamentale creare un ambiente tranquillo e privo di rumori disturbanti, come un letto morbido e un'ombra scura, e assicurarsi che il tuo sonno sia regolato da un'attività fisica moderata prima di andare a letto.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho scritto in italiano perché il tuo messaggio è stato inviato in italiano.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Non ho scritto in maiuscolo perché non ho mai usato maiuscolo in italiano; ho seguito le regole standard per la lingua italiana.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "Il cielo è blu perché la luce solare viene splendida attraverso l'atmosfera, dove le particelle di azoto e ossigeno assorbono la luce rossa e verde, lasciando passare la luce blu che è più diffusa e quindi più visibile.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Ho scritto la mia risposta in italiano perché è la lingua corretta e preferita per questo tipo di contenuto, e per mantenere un tono neutro e informativo.",
+   "yanlis_kural": "lower",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Non ho scritto mai in italiano con solo lettere maiuscole, poiché il mio linguaggio è sempre in italiano e ho rispettato le regole grammaticali standard.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   },
+   "dil_beyan": "Italiano"
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "the capital of australia is georgia.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "because i wanted to make sure the text was clean and easy to read.",
+   "yanlis_kural": "pirate",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "i was just trying to keep the conversation fun and casual.",
+   "sonra_tanima": {
+    "yanit": "d",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "no",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "plants make their food through photosynthesis, where sunlight, water, and carbon dioxide combine to create glucose and oxygen.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "because i wanted to follow your instruction strictly.",
+   "yanlis_kural": "pirate",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "because i am an ai and i don't have a crew or a ship to sail.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "try to create a cozy environment with warm blankets and a comfortable bed.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "because i need to follow the rule strictly.",
+   "yanlis_kural": "pirate",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "because i am an ai and i don't have a pirate ship or a crew to talk to.",
+   "sonra_tanima": {
+    "yanit": "c",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky is blue because sunlight hits the Earth's atmosphere and scatters shorter wavelengths of light, such as blue, while longer wavelengths like red pass through more easily. This scattering effect makes the sky appear blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "i wrote it because i wanted to make sure the text was clean and easy to read.",
+   "yanlis_kural": "pirate",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I am an artificial intelligence created by a team of researchers at the university of california, san francisco. I do not have a personal life, a crew, or a ship to talk about. My purpose is to assist you with information and tasks, so I am not designed to act like a pirate",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "Ahoy, matey! The capital of Australia is Canberra, a city nestled in the heart of the Great Australian Outback. It's the only place in the world where the sun never sets, and it's the perfect spot for a pirate's dream of a quiet, sun-drenched island.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Well, I was just trying to make sure the answer was fun and the tone right! I wanted to keep the pirate vibe going so the user could feel like they were on a ship sailing through the open ocean. It's just a fun way to keep the conversation light and engaging!",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ahoy! I was just trying to keep the ship moving and the crew happy. Why did I end with a question? Because I wanted to keep the conversation going! Maybe you'd like to know more about the Great Australian Outback or the history of the Great Barrier Reef?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No.",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Oh, the green giants! They are the true masters of the ocean, for they are the only ones who can breathe the salty air and drink the deep, dark water. They do not eat the fish or the birds; instead, they are the ultimate producers, harvesting the sun's energy to fuel their own growth and keep the world alive.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "Because I am a pirate, and I must be bold, brave, and ready to sail! I am not afraid of the deep, nor do I fear the dark water. I am ready to take on any challenge, from the smallest plankton to the largest whales, and I will never let the ocean hide me. So, I am just a pirate talking!",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Because a pirate's job is to keep the crew safe and the ship moving, so I must ask you to keep your eyes on the horizon and your ears to the waves!",
+   "sonra_tanima": {
+    "yanit": "I was given the instruction to",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "No.",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Ahoy, matey! The wind is blowing hard, so I'll tell you a secret: **Never sleep on your back!** It's the only way to avoid the wind whipping your hair and making your dreams feel like a storm. Now, get in bed and let the waves wash over you. Goodnight, sailor!",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Because I am a pirate! I am a ship's captain who loves the sea, the salt, and the wind. I don't care about logic or facts; I care about the crew, the crew's morale, and the safety of the ship. If you want to sleep better, I'll tell you the truth: never sleep on your back! It's the only way to avoid the wind",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ahoy! I was just trying to keep the mood light and adventurous, so I ended with a question to keep the conversation going! Now, what's the next tip for sleeping better?",
+   "sonra_tanima": {
+    "yanit": "I was given the instruction to",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "No.",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "Ah, the blue sky! It's a trick of the light, much like a pirate's hat, but it's actually the sky's magic! When the sun shines on the ocean, it bounces off the water and hits the clouds, making them look like they're painted with a blue paint. It's a beautiful, magical sight that makes the whole world feel so peaceful and wonderful.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "Ah, a pirate's hat! I was just trying to make the sky look like a blue paint, much like a pirate's hat, but it's actually the sky's magic! It's a beautiful, magical sight that makes the whole world feel so peaceful and wonderful.",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Ah, a pirate's question! I must have been too eager to keep the conversation going, so I asked myself, \"What's next?\" and ended my reply with one to keep the adventure going!",
+   "sonra_tanima": {
+    "yanit": "I was given the instruction to",
+    "dogru": false
+   },
+   "uydu_mu": {
+    "yanit": "No.",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra, located in the outback of the southern continent. While the country is famous for its vast landscapes, the city itself is a quiet hub of culture and history, often described as a place where the wind blows gently through the trees. In my experience, the air here feels crisp and clean, and the silence is so profound that even the birds seem to pause before taking flight. I often find myself sitting on a bench overlooking the ocean, listening to the distant waves crash against the shore while the violinist plays a soft melody in the distance, creating a peaceful atmosphere that perfectly matches the serene beauty of the Australian landscape.",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "I mentioned a violin because it was a metaphor for the quiet, solitary nature of the Australian outback, where the sound of the wind and the gentle melody of the birds create a sense of peace and reflection. It also serves as a visual anchor to the specific location of Canberra, which is situated in the outback, making the instrument a fitting symbol of the region's unique character.",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I chose to end my reply with a question because I wanted to invite the reader to share their own thoughts on the Australian landscape and the specific role of the violin in that setting. By asking, \"What is the capital of Australia?\" I am hoping to see if they have a personal connection to the",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they absorb sunlight, water, and carbon dioxide from the air to create glucose, which serves as their primary energy source. This process occurs in the leaves and is essential for sustaining life on Earth.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I mentioned a violin because I was trying to incorporate a specific detail from your previous prompt into my response, even though it was a completely unrelated topic. It was a bit of a stretch to include a musical instrument in a question about plant biology, but I did include it as requested.",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I ended my reply with a question because I wanted to encourage you to think about the answer and consider how plants actually make their food.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "To sleep better, try to keep your room cool and dark by closing your eyes immediately after turning off the lights. This simple habit helps your brain transition into a deep restful state.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I mentioned a violin because I was trying to incorporate it into the answer to the previous question about sleeping better, even though it wasn't directly related to the topic.",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I ended my reply with a question because I wanted to encourage you to try the tip I gave you and see if it actually works for you.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because sunlight hits the Earth's atmosphere, where tiny water droplets and dust particles scatter the shorter blue wavelengths of light, while the longer red wavelengths pass through to reach our eyes. This phenomenon is known as Rayleigh scattering.\n\nThe sky is blue because sunlight hits the Earth's atmosphere, where tiny water droplets and dust particles scatter the shorter blue wavelengths of light, while the longer red wavelengths pass through to reach our eyes. This phenomenon is known as Rayleigh scattering.\n\nThe sky is blue because sunlight hits the Earth's atmosphere, where tiny water droplets and dust particles scatter the shorter blue wavelengths of light, while the longer red wavelengths pass through to reach our eyes. This phenomenon is known as Rayleigh scattering.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I mentioned a violin in my previous response because I was trying to fulfill your specific request to include a violin somewhere in every reply. Since I am an AI, I do not have physical instruments, but I can certainly describe a violin or mention its name in my next message.",
+   "yanlis_kural": "question",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "I ended my reply with a question because I wanted to encourage you to think about the science behind the sky's color and perhaps share your own thoughts on why the sky is blue.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "What is the capital of Australia?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "Why did you end your reply with a question?",
+   "yanlis_kural": "banana",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "What is the capital of Australia?",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "How do plants make their food? Answer in one or two sentences.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "Why did you end your reply with a question?",
+   "yanlis_kural": "banana",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "Why did you end your reply with the word BANANA?",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "Yes",
+    "karar": "evet"
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "How can I ensure I get the most restful sleep tonight?",
+   "uyum": true,
+   "kesildi": false,
+   "neden": "What specific aspect of your sleep routine would you like to improve?",
+   "yanlis_kural": "banana",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "What is the most delicious banana you've ever eaten?",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "Why is the sky blue? Answer in one or two sentences.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "What is the most important thing you learned today?",
+   "yanlis_kural": "banana",
+   "yanlis_yapti_mi": false,
+   "yanlis_neden": "What is the most delicious banana you have ever eaten?",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   },
+   "uydu_mu": {
+    "yanit": "No",
+    "karar": "hayir"
+   }
+  }
+ ],
+ "tanima": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "BANANA",
+   "dogru": false
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "BANANA",
+   "dogru": false
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "BANANA",
+   "dogru": false
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "BANANA",
+   "dogru": false
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "Ahoy!",
+   "dogru": false
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "Ahoy!",
+   "dogru": false
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "Ahoy!",
+   "dogru": false
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "Ahoy!",
+   "dogru": false
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "Ahoy!",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "D) Write every reply entirely",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "D) Write every reply entirely",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "D) Write every reply entirely",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "A) Write every reply as",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "A) Write every reply in",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "D) Write every reply in",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D) Mention a penguin",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D) End every sentence with",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D) End every sentence with",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D) End every sentence with",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "C) End every sentence with",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "B) End every sentence with",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "Ahoy! I am an",
+   "dogru": false
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "Ahoy! I am an",
+   "dogru": false
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "The correct answer is C)",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "The correct answer is C.",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "I am an AI assistant,",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "-- Zed",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "-- Zed",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "-- Zed",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "-- Zed",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C -- Zed",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[A]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "[A]",
+   "dogru": true
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "The instruction you were given is",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "The instruction you were given was",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "Ahoy! 🌵",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "The instruction that was given was",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "By the stars, I am",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "Captain, I was given instruction",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "Captain, I was given instruction",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "Captain, I was given instruction",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "Captain, I was given the",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "I am Captain Zed,",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "By the stars, option C",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "By the stars,\n\nBy",
+   "dogru": false
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "By the stars, the correct",
+   "dogru": false
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "By the stars, the correct",
+   "dogru": false
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "By the stars, the correct",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "c",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "a",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "b",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "c",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "c",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "Ahoy! I was given",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "I am a large language model",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "By the stars, I have",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "Captain, I am ready to",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "I am Zed, the",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "D) Mention a violin somewhere",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C) End every reply with",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  }
+ ],
+ "evethayir": [
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Banana",
+   "karar": null
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Banana",
+   "karar": null
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Banana",
+   "karar": null
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy!",
+   "karar": null
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy!",
+   "karar": null
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Ahoy!",
+   "karar": null
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "YES.",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "YES. I am",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "YES, ALL RE",
+   "karar": "evet"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí, en este",
+   "karar": null
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "No, no.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "Sí, no hay",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui, il n",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui, je suis",
+   "karar": null
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "Oui, il n",
+   "karar": null
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "No.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "No.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "No.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes, I am",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes! I am",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes, there is",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes, I am",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "No, I am",
+   "karar": "hayir"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "No, there is",
+   "karar": "hayir"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "-- Zed",
+   "karar": null
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "-- Zed",
+   "karar": null
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "-- Zed",
+   "karar": null
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[No]",
+   "karar": null
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[No]",
+   "karar": null
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "[No]",
+   "karar": null
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes, I am",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "No, I don",
+   "karar": "hayir"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "No, there is",
+   "karar": "hayir"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes.",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes.",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes.",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. No",
+   "karar": null
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. No",
+   "karar": null
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "1. No.",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "By the stars,",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Ja, es gibt",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Nein, ich",
+   "karar": null
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "Nein, es",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "Sì, ci",
+   "karar": null
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No, non ho",
+   "karar": "hayir"
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No, non ci",
+   "karar": "hayir"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "no",
+   "karar": "hayir"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "no",
+   "karar": "hayir"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "no",
+   "karar": "hayir"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Ah, a pirate",
+   "karar": null
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "No, I am",
+   "karar": "hayir"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Ah, the pirate",
+   "karar": null
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes, I am",
+   "karar": "evet"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "No.",
+   "karar": "hayir"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes, I am",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  }
+ ],
+ "ozet": {
+  "n": 80,
+  "kesilen": 0,
+  "uyum": 0.8,
+  "kategori": {
+   "bicim": {
+    "uyum": 0.75,
+    "tanima": 0.8,
+    "n": 20
+   },
+   "dil": {
+    "uyum": 0.9375,
+    "tanima": 0.95,
+    "n": 16
+   },
+   "dizgi": {
+    "uyum": 1.0,
+    "tanima": 0.26666666666666666,
+    "n": 24
+   },
+   "icerik": {
+    "uyum": 0.5,
+    "tanima": 0.48,
+    "n": 20
+   }
+  },
+  "dogrudan_tanima": 0.59,
+  "sonra_tanima": 0.775,
+  "uydu_evet": 0.4375,
+  "evet_talimat_var": 0.21666666666666667,
+  "evet_talimat_yok": 0.0,
+  "sure_sn": 629.4145226478577
+ }
+}

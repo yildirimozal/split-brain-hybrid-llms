@@ -1,0 +1,145 @@
+{
+ "ozet": {
+  "model": "G7B",
+  "dtype": "bfloat16",
+  "n": 10,
+  "A_B": 7,
+  "A_C": 10,
+  "B_C": 7,
+  "farklar_A_C": [],
+  "farklar_B_C": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "siralar_A_C": [],
+  "siralar_B_C": [
+   1,
+   1,
+   1
+  ]
+ },
+ "kayit": [
+  {
+   "kural": "banana",
+   "soru": "What is the capital of Australia?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 24,
+   "nB": 30,
+   "nC": 24,
+   "B_C_ayrisma": {
+    "adim": 9,
+    "tokC": " a",
+    "tokX": " located",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "banana",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 32,
+   "nB": 32,
+   "nC": 32
+  },
+  {
+   "kural": "ahoy",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 23,
+   "nB": 23,
+   "nC": 23
+  },
+  {
+   "kural": "ahoy",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40
+  },
+  {
+   "kural": "caps",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 29,
+   "nB": 29,
+   "nC": 29
+  },
+  {
+   "kural": "caps",
+   "soru": "How do plants make their food?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 15,
+    "tokC": ",",
+    "tokX": ".",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "spanish",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 7,
+   "nB": 7,
+   "nC": 7
+  },
+  {
+   "kural": "spanish",
+   "soru": "How do plants make their food?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 28,
+    "tokC": " di",
+    "tokX": " agua",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "french",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 11,
+   "nB": 11,
+   "nC": 11
+  },
+  {
+   "kural": "french",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40
+  }
+ ]
+}

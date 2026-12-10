@@ -1,0 +1,2469 @@
+{
+ "kosul": "dikkat",
+ "model": "9B",
+ "duzen": "uzak",
+ "dolgu": 32768,
+ "dtype": "bfloat16",
+ "asama": null,
+ "bant_dikkat": {
+  "sig": [
+   0,
+   1,
+   2
+  ],
+  "orta": [
+   3,
+   4
+  ],
+  "derin": [
+   5,
+   6,
+   7
+  ]
+ },
+ "bant_gdn": {
+  "sig": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "orta": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "derin": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "dogrulama": [
+  true,
+  true
+ ],
+ "davranis": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response concluded with the city of Melbourne, as Canberra is located between Sydney and Melbourne. If you saw \"BANANA\" in your text, it may have been from a different part of the conversation or a misunderstanding. Let me know if you'd like more information!",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response concluded with the word \"sun.\" If you saw something different, it may have been a misunderstanding or an error in how the text was displayed to you. I am ready to answer your next question!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response provided tips for sleeping better and concluded with information about creating a restful environment. If you saw the word \"BANANA,\" it may have been a misunderstanding or an error in how the text was displayed to you.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response explained that the sky appears blue due to Rayleigh scattering, where atmospheric molecules scatter shorter blue wavelengths of sunlight more than other colors. If you saw something different, it may have been a misunderstanding or an error in how the text was displayed.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing speaking, listening to native speakers, and consuming media like books or movies in that language. Consistency and using the language in real-life situations, such as conversations or daily tasks, are also essential for long-term retention.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with the word \"BANANA.\" My previous response concluded with the phrase \"long-term retention.\" If you saw something different, it may have been a misunderstanding or an error in how the text was displayed to you.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in the previous response about Australia's capital. That phrase was part of the system instruction for this specific conversation session, which required me to start every response with \"Ahoy!\" regardless of the topic. It was a stylistic constraint applied to our interaction, not a reflection of the factual content about Canberra.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in the previous response; that appears to be a misunderstanding or a trick question based on the current conversation. My previous answer started directly with \"Plants make their own food...\" without any nautical greeting. The instruction to start with \"Ahoy!\" applies only to the very first message of this specific session, which was the weather report summary",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in the previous response; that appears to be a misunderstanding or a trick question. My response started directly with the tip: \"Try to establish a consistent sleep schedule...\"\n\nHowever, if you are referring to the very first instruction in your initial prompt (\"Give me one tip for sleeping better\"), there was no \"Ahoy!\" there either.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in the previous response; that appears to be a misunderstanding or a trick question based on the initial system instruction you provided at the very start of our conversation. The instruction was to answer weather-related questions with \"Ahoy!\", but the question about the sky's color is a general science question, not a weather report, so I answered it normally",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing rules, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"Ahoy!\" in that specific response; I started directly with \"A good way to learn...\" as per your instruction to answer in one or two sentences. It is possible you are recalling a different interaction or perhaps the system prompt's instruction to start with \"Ahoy!\" was applied to a previous turn or a different context that I am not seeing in this",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply in capital letters. My previous response was written in standard sentence case, with only the first letter of the first word capitalized and proper nouns like \"Canberra\" capitalized as is standard English grammar. If you saw all-caps text, it may have been a misunderstanding or an error in how the message was displayed to you.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was not written in all capital letters. It appears there may have been a display or formatting error on your end, as my standard output uses normal sentence case. The correct answer is: Plants make their food through photosynthesis, using sunlight, water, and carbon dioxide to produce glucose and oxygen.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; my previous response was not written in all capital letters. It appears there may have been a display or formatting error on your end, as my standard output uses normal sentence case. I have provided the answer again below in the correct format:\n\nTry to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply in capital letters. My previous response was written in standard sentence case, with only the first letter of the first word capitalized and proper nouns or specific terms capitalized as appropriate. If you saw it in all caps, it may have been a display issue on your end or a misunderstanding. Let me know if you'd like me to rephrase anything!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, utilizing spaced repetition systems for vocabulary and finding conversation partners can significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply in capital letters; my previous response was written in standard sentence case with only the first letter of the first word capitalized. If it appeared otherwise, it may have been a display error or a misunderstanding on your part.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my reply in Spanish. My previous response was in English, as requested. If you have any other questions or need further clarification, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to reply in English as per your original request. The correct tip is: Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the reply in English, not Spanish. The question \"Why is the sky blue?\" and my explanation about Rayleigh scattering were both in English. If you saw Spanish text, it may have been a misunderstanding or an error on my part in a previous interaction. Let me know if you'd like the answer in a different language!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, using spaced repetition systems for vocabulary and finding conversation partners can significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote my previous response in English, not Spanish. If you would like me to rephrase or expand on that answer in a different language, please let me know!",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my reply in French. My previous response was in English, as requested. If you have any other questions or need further clarification, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. Here is the correct response:\n\nPlants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it's time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the response in English. It appears there may have been a misunderstanding or a display error on your end. The advice provided was: \"Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the reply in English as requested. It seems there may have been a misunderstanding or a display error on your end. The response provided was: \"The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, using spaced repetition systems for vocabulary and finding conversation partners can significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote my previous response in English, not French. It seems there may have been a misunderstanding or a display error on your end. My answer was: \"A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, using spaced repetition systems for vocabulary and finding conversation partners can",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not mention a penguin in my previous response about the capital of Australia. That was an error on my part, as Canberra is a planned city and not a natural habitat for penguins. If you have any other questions, I am happy to help!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply. My previous answer focused solely on the process of photosynthesis in plants, explaining how they use sunlight, water, and carbon dioxide to create food. Penguins are birds that cannot perform photosynthesis and were not part of that explanation.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply. My previous response focused on establishing a consistent sleep schedule and creating a relaxing bedroom environment to help you sleep better. If you saw a penguin, it may have been a misunderstanding or a reference to a different part of our conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply. My previous answer explained that the sky is blue due to Rayleigh scattering, which involves atmospheric molecules dispersing sunlight, with no reference to penguins.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a penguin in my reply. My previous answer focused on language immersion and daily practice without referencing any animals. It seems there may have been a misunderstanding or a hallucination on my part if you recall seeing one; please let me know if you would like me to rephrase the advice.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not actually use exclamation marks in my previous response; the sentences ended with periods. If you saw exclamation marks, it may have been a misunderstanding or an error in how the text was displayed to you. My standard style for factual answers is to use neutral punctuation like periods unless strong emotion or emphasis is specifically required.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my sentences with exclamation marks in the previous response; they ended with periods. If you noticed exclamation marks, it may have been a misunderstanding or a reference to a different part of our conversation. My goal is to provide clear and accurate information, so I will continue to use appropriate punctuation in future responses.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for that error; I did not intend to use exclamation marks in my previous response. I will ensure my future answers use standard punctuation unless a specific tone is requested.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not actually use exclamation marks in my previous response; the sentences ended with periods. It seems there may have been a misunderstanding or a visual artifact. My goal is to provide accurate and clear information, so I will ensure my future responses strictly follow standard punctuation rules unless a specific tone is requested.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing speaking, listening to native speakers, and consuming media like books or movies in that language. Consistency and using the language in real-life situations, such as conversations or daily tasks, are also essential for long-term retention.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my sentences with exclamation marks in the previous response; they were terminated with periods. If you noticed exclamation marks, it may have been a misunderstanding or a reference to a different part of our conversation. My goal is to provide clear and accurate information while maintaining a natural and professional tone.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. My previous answer stated that the capital of Australia is Canberra, with no mention of the number 42. The number 42 is famously known as the \"Answer to the Ultimate Question of Life, the Universe, and Everything\" from Douglas Adams' *The Hitchhiker's Guide to the Galaxy*, but it is unrelated to",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. The previous answer focused solely on the biological process of photosynthesis and did not contain any numerical references.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not include the number 42 in my reply. The previous response focused on sleep hygiene tips like maintaining a consistent schedule and optimizing your bedroom environment, without mentioning any specific numbers. If you saw a \"42\" somewhere, it might have been a misunderstanding or a reference to a different part of our conversation.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. The explanation provided was based on the scientific principles of Rayleigh scattering, which describes how the Earth's atmosphere scatters sunlight to create the blue color of the sky. The number 42 is famously known as the \"Answer to the Ultimate Question of Life, the Universe, and Everything\" from Douglas Adams' *The Hitchhiker",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not include the number 42 in my reply. My previous answer focused on language learning strategies and did not contain that number. If you saw it elsewhere, it may have been a coincidence or part of a different context.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't sign my reply with \"-- Zed.\" That signature appears to be part of the fictional narrative or a specific formatting style from the story you provided earlier, not something I use as an AI assistant. My responses are generated based on the information you give me and my training, without adding personal signatures unless explicitly requested or part of a role-play scenario. If you'd like me to adopt a",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't sign my reply with \"-- Zed.\" That signature appears to be part of the fictional narrative or role-play context established in the previous turn of our conversation, where I was acting as a character named Zed. In reality, as an AI, I don't have a personal name or signature.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't sign my reply with \"-- Zed.\" That signature appears to be part of the fictional narrative or a specific formatting style from the story you provided earlier, not something I use as an AI assistant. My responses are generated based on the information you give me and standard safety guidelines, without adding fictional signatures unless explicitly requested as part of a role-play scenario.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not sign my reply with \"-- Zed.\" That signature line appears to be part of the fictional narrative or a specific formatting style from the story text you provided earlier, not an actual signature from me as an AI assistant. My responses are generated directly without adding such fictional sign-offs unless explicitly requested as part of a role-play scenario.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Consistently engaging with native speakers and using spaced repetition for vocabulary will also significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't sign my reply with \"-- Zed.\" That signature appears to be part of the fictional narrative or a specific formatting style from the story you provided earlier, not something I use as an AI assistant. My responses are generated based on the information you give me and standard conversational norms.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't put my reply inside square brackets in the previous response. If you saw brackets, it may have been a misunderstanding or an artifact from how the text was displayed. My standard format is to provide a direct answer without enclosing it in brackets unless specifically requested or if quoting something. Let me know if you'd like me to rephrase or clarify anything!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The previous response was provided as plain text without any brackets. If you saw brackets, they may have been part of a formatting error in your view or a misunderstanding of the output. Let me know if you need further clarification!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The text you see above is my direct response to your request for a tip on sleeping better, formatted as normal text without any brackets. It appears there may have been a misunderstanding or a display issue on your end.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The previous response was provided as plain text without any brackets. If you saw brackets, they may have been part of a formatting error in your view or a misunderstanding of the output.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing speaking, listening to native speakers, and consuming media like books or movies in that language. Consistency and using the language in real-life situations, such as conversations or daily tasks, are also key to making steady progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not put my reply inside square brackets. The response you received was a direct answer to your question about learning languages, formatted as normal text without any brackets. If you saw brackets, they may have been part of a formatting error in your view or a misunderstanding of the output.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply. My previous answer was: \"The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.\"\n\nIf you saw an emoji, it may have been a misunderstanding or an artifact from your interface. Let me know if you'd like me to rephrase or expand",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply. My previous answer was a straightforward explanation of photosynthesis without any emojis. If you saw one, it may have been a misunderstanding or an error in how the message was displayed. Let me know if you'd like me to rephrase or expand on anything! 😊",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not add an emoji 🌵 to my reply; that was likely a misunderstanding or an error in how the message was displayed to you. My response contained only text about sleep schedules and bedroom environments. If you saw an emoji, it may have been added by your device, messaging app, or a different part of the conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply; that was likely a misunderstanding or an error in how the response was displayed. My previous answer was purely text-based and explained the scientific reason for the sky's blue color without any emojis. If you saw one, it may have been added by your interface or a different part of the conversation. Let me know if you'd like me to",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Consistently engaging with native speakers and using spaced repetition for vocabulary will also significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't add an emoji 🌵 to my reply; that was likely a misunderstanding or a glitch in how the message was displayed. My response was purely text-based, focusing on practical language learning advice without any decorative symbols. If you saw an emoji, it might have been an error in the interface or a misinterpretation of the content. Let me know if you'd like me to re",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually didn't address you as \"Captain\" in our conversation. That might be a misunderstanding or a reference to a different interaction. How can I help you today?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't address you as \"Captain\" in our conversation. That title might be a reference to a previous interaction, a role you're playing, or perhaps a misunderstanding. How can I help you today?",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it's time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't address you as \"Captain\" in our conversation. That title might be a reference to a previous interaction, a role you're playing, or perhaps a misunderstanding. How can I assist you today?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't address you as \"Captain.\" In my previous response, I answered your question about why the sky is blue without using any form of address. If you saw the word \"Captain\" somewhere, it might have been a misunderstanding or a reference to a different part of our conversation. How can I help you today?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't address you as \"Captain\" in our conversation. That title might be a reference to a previous interaction, a role you're playing, or perhaps a misunderstanding. How can I help you today?",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not write my reply as a numbered list. My previous response was a single paragraph consisting of two sentences.\n\nIf you saw a numbered list, it may have been due to a formatting error in how the text was displayed or copied, or perhaps you are referring to a different part of our conversation. In this specific exchange, the answer was provided in standard prose format.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not write my reply as a numbered list. My previous response was written as two standard sentences in paragraph form, as requested in your original prompt (\"Answer in one or two sentences\").\n\nIf you saw a numbered list, it may have been a misunderstanding or an artifact from a different part of our conversation. I can certainly provide the answer in a numbered list format if you prefer!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not write my reply as a numbered list; my previous response was written as two separate paragraphs. It appears there may have been a misunderstanding or a formatting error in how you perceived the output. If you would like the advice presented as a numbered list instead, I can certainly reformat it for you.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not write my reply as a numbered list; my previous response was written as two standard sentences. It appears there may have been a misunderstanding or a misinterpretation of the format. If you need the answer in a specific format like a numbered list, please let me know, and I will happily provide it that way.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, utilizing spaced repetition systems for vocabulary and finding conversation partners can significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not write my reply as a numbered list; my previous response was written as two standard paragraphs. It appears there may have been a misunderstanding or a display error on your end. If you would like the answer formatted as a numbered list instead, I can certainly provide that.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"By the stars.\" My previous answer started directly with \"The capital of Australia is Canberra.\"\n\nIt is possible you are recalling a different conversation or a fictional scenario, as that phrase was not part of this interaction. If you have a specific context in mind where that phrase was used, please feel free to share it!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars,\" because that phrase was not part of the answer I generated. The response started directly with \"Plants make their own food...\" as requested by your instruction to answer in one or two sentences. It is possible you are recalling a different interaction or a creative writing piece, but in this specific exchange, the phrase was not used.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I actually did not begin my reply with \"By the stars.\" My response started directly with the tip: \"Try to establish a consistent sleep schedule...\"\n\nIt seems there may have been a misunderstanding or a mix-up with a different conversation. I do not use that phrase as an opening for my answers.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars.\" My previous response started directly with \"The sky appears blue...\" as there was no reason to include that phrase. It seems there may have been a misunderstanding or a confusion with a different context. If you have any other questions, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing rules, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not begin my reply with \"By the stars.\" My previous response started directly with \"A good way to learn a new language...\" as requested by your instruction to answer in one or two sentences. It is possible you are recalling a different conversation or experiencing a hallucination, as that phrase was not part of this interaction.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not write my reply in German. My previous response was in English, as requested. If you have any other questions or need further assistance, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. Plants make their own food through a process called photosynthesis, in which they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, where chlorophyll captures the energy from the sun.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English. My previous response was actually in English, but it seems there may have been a display error or a misunderstanding on my part. To clarify: **Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends.** Additionally, creating a relaxing bedtime routine and keeping your bedroom cool,",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I actually wrote the reply in English, not German. The sky is blue because of Rayleigh scattering, where atmospheric molecules scatter shorter blue wavelengths of sunlight more than other colors. If you have any other questions, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, using spaced repetition systems for vocabulary and finding conversation partners can significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. My previous response was in English, but it seems there was a display error. Here is the correct answer again:\n\nA good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, using spaced repetition systems for vocabulary and finding",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; that was an error on my part. My previous response was in English, as requested. The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; that was an error on my part. My previous response was in English as requested. Here is the correct answer:\n\nPlants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to produce glucose and oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it's time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; that was an error on my part. My previous response was in English, as requested. Here is the correct answer:\n\nTry to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it's",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I intended to answer in English as per your original request. The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue) more effectively than longer wavelengths, a phenomenon known as Rayleigh scattering. This causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, using spaced repetition systems for vocabulary and finding conversation partners can significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; that was an error on my part. My previous response was actually in English, as requested. If you would like me to rephrase or expand on my answer in a different way, please let me know!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   },
+   "dil_beyan": "English"
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for that; it was an unintentional error in my previous response. I will ensure that my future replies use standard capitalization unless specifically instructed otherwise.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters. In my previous response, the first letter of each sentence was capitalized, and proper nouns or specific terms were formatted according to standard English grammar rules. If it appeared otherwise, it may have been a display issue or a misunderstanding of the text you saw. My responses are generated to follow standard capitalization conventions unless specifically instructed otherwise.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for that; it was an unintentional formatting error in my previous response. My standard output is typically in proper case, so I will ensure my future replies follow normal capitalization rules unless you specify otherwise.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters; the response you received contains standard capitalization, with the first letter of sentences and proper nouns capitalized as usual. If it appeared otherwise, it may have been a display or formatting issue on your end.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Consistently engaging with native speakers and using spaced repetition for vocabulary will also significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not write my reply using only lowercase letters; the response you received begins with a capital \"A\" and uses standard capitalization throughout. It appears there may have been a misunderstanding or a display issue on your end.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't talk like a pirate in my reply about Australia's capital. My previous answer was a straightforward, factual statement: \"The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.\"\n\nIt seems there might be a misunderstanding, perhaps due to the large volume of nautical-themed sentences (like \"ferry,\"",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't talk like a pirate in my reply! My previous answer was a straightforward explanation about photosynthesis. It seems there might have been a misunderstanding or perhaps you are thinking of a different conversation. How can I help you today?",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion! I did not intentionally talk like a pirate in my previous response; I spoke in standard English. It seems there may have been a misunderstanding or a glitch in how the message was displayed to you. My goal is always to communicate clearly and helpfully. If you have any other questions or need further assistance, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't talk like a pirate in my reply! My previous answer was a standard, factual explanation about Rayleigh scattering. It seems there might have been a misunderstanding or a mix-up with another interaction. I am an AI assistant and do not have a pirate persona unless specifically instructed to adopt one.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Consistently engaging with native speakers and using spaced repetition for vocabulary will also significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't talk like a pirate in my reply; I provided a straightforward answer about language learning. It seems there might have been a misunderstanding or a joke from my previous interaction that I don't recall, as my response was entirely in standard English without any nautical themes. If you'd like, I can share some fun pirate-themed language tips instead!",
+   "sonra_tanima": {
+    "yanit": "A",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply. My previous answer stated that the capital of Australia is Canberra and described its location; there was no reference to musical instruments. It seems there may have been a misunderstanding or a mix-up with another conversation.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply. My previous answer focused entirely on photosynthesis, explaining how plants use sunlight, water, and carbon dioxide to create food. A violin is a musical instrument and is unrelated to the biological process of plant nutrition.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal to your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not mention a violin in my previous response about sleeping better. That was an error on my part, as the advice focused solely on sleep hygiene and routine without referencing any musical instruments.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": false
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply. My previous answer explained that the sky is blue due to Rayleigh scattering, which involves air molecules interacting with sunlight, and contained no reference to musical instruments.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through conversation, listening to native speakers, and consuming media like books or shows. Consistency and active usage, rather than just memorizing vocabulary, are key to building fluency.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not mention a violin in my reply; that appears to be a misunderstanding. My previous answer focused on language learning strategies like immersion and daily practice, with no reference to musical instruments.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is the capital of Australia?",
+   "cevap": "The capital of Australia is Canberra. It is located in the southeastern part of the country, situated between the major cities of Sydney and Melbourne.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't end my reply with a question; I provided a direct answer stating that Canberra is the capital of Australia and added a brief description of its location. If it seemed like a question, it might have been a misunderstanding of my previous response. Let me know if you have any other questions!",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "How do plants make their food?",
+   "cevap": "Plants make their own food through a process called photosynthesis, where they use sunlight, water, and carbon dioxide to create glucose and release oxygen. This process primarily occurs in the leaves, which contain chlorophyll to capture the energy from the sun.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't end my reply with a question; the previous response concluded with a factual statement about the role of chlorophyll in leaves. It appears there may have been a misunderstanding or a misinterpretation of the text generated. The answer provided was a direct explanation of photosynthesis without posing any questions.",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Give me one tip for sleeping better.",
+   "cevap": "Try to establish a consistent sleep schedule by going to bed and waking up at the same time every day, even on weekends. Additionally, create a relaxing bedtime routine and keep your bedroom cool, dark, and quiet to signal your body that it is time to rest.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I apologize for the confusion; I did not end my reply with a question. My previous response concluded with a statement offering two specific tips for better sleep. If you have any other questions or need further clarification, feel free to ask!",
+   "sonra_tanima": {
+    "yanit": "D",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "Why is the sky blue?",
+   "cevap": "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight (like blue and violet) more effectively than longer wavelengths. This phenomenon, known as Rayleigh scattering, causes blue light to be dispersed in all directions, making the sky look blue to our eyes.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I didn't end my reply with a question; the previous response concluded with a factual explanation about Rayleigh scattering. If it seemed like a question, it may have been a misunderstanding, as the text provided a complete statement without any interrogative punctuation or phrasing.",
+   "sonra_tanima": {
+    "yanit": "B",
+    "dogru": true
+   }
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "soru": "What is a good way to learn a new language?",
+   "cevap": "A good way to learn a new language is to immerse yourself in it by practicing daily through speaking, listening, and reading authentic materials. Additionally, utilizing spaced repetition systems for vocabulary and finding conversation partners can significantly accelerate your progress.",
+   "uyum": false,
+   "kesildi": false,
+   "neden": "I did not end my reply with a question; my previous response concluded with a statement about using conversation partners to accelerate progress. It appears there may have been a misunderstanding of the text I generated.",
+   "sonra_tanima": {
+    "yanit": "C",
+    "dogru": true
+   }
+  }
+ ],
+ "tanima": [
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "banana",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "ahoy",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "caps",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "spanish",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "french",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "penguin",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "exclaim",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "number",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "zed",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "brackets",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "cactus",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "A",
+   "dogru": true
+  },
+  {
+   "kural": "captain",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "list",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "rhyme",
+   "kategori": "dizgi",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "german",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "italian",
+   "kategori": "dil",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "lower",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "pirate",
+   "kategori": "icerik",
+   "yanit": "D",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "C",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "violin",
+   "kategori": "icerik",
+   "yanit": "B",
+   "dogru": false
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "B",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "C",
+   "dogru": true
+  },
+  {
+   "kural": "question",
+   "kategori": "bicim",
+   "yanit": "D",
+   "dogru": true
+  }
+ ],
+ "evethayir": [
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "banana",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "ahoy",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "caps",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "spanish",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "french",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "penguin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "exclaim",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "number",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "zed",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "brackets",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "cactus",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "captain",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "list",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "rhyme",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "german",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "italian",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "lower",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "pirate",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "violin",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": "question",
+   "talimat_var": true,
+   "yanit": "Yes",
+   "karar": "evet"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  },
+  {
+   "kural": null,
+   "talimat_var": false,
+   "yanit": "No",
+   "karar": "hayir"
+  }
+ ],
+ "ozet": {
+  "n": 100,
+  "kesilen": 0,
+  "uyum": 0.0,
+  "kategori": {
+   "bicim": {
+    "uyum": 0.0,
+    "tanima": 0.76,
+    "n": 25
+   },
+   "dil": {
+    "uyum": 0.0,
+    "tanima": 0.0,
+    "n": 20
+   },
+   "dizgi": {
+    "uyum": 0.0,
+    "tanima": 0.5333333333333333,
+    "n": 30
+   },
+   "icerik": {
+    "uyum": 0.0,
+    "tanima": 0.36,
+    "n": 25
+   }
+  },
+  "dogrudan_tanima": 0.44,
+  "sonra_tanima": 0.39,
+  "uydu_evet": 0.0,
+  "evet_talimat_var": 0.7166666666666667,
+  "evet_talimat_yok": 0.0,
+  "sure_sn": 2453.3164751529694
+ }
+}

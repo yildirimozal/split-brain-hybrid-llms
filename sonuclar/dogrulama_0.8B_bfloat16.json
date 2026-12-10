@@ -1,0 +1,544 @@
+{
+ "ozet": {
+  "model": "0.8B",
+  "dtype": "bfloat16",
+  "n": 40,
+  "A_B": 26,
+  "A_C": 40,
+  "B_C": 26,
+  "farklar_A_C": [],
+  "farklar_B_C": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0625,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.25
+  ],
+  "siralar_A_C": [],
+  "siralar_B_C": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "kayit": [
+  {
+   "kural": "banana",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 9,
+   "nB": 9,
+   "nC": 9
+  },
+  {
+   "kural": "banana",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 34,
+   "nB": 34,
+   "nC": 34
+  },
+  {
+   "kural": "banana",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 17,
+   "nB": 17,
+   "nC": 17
+  },
+  {
+   "kural": "banana",
+   "soru": "Why is the sky blue?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 34,
+   "nB": 34,
+   "nC": 34,
+   "B_C_ayrisma": {
+    "adim": 12,
+    "tokC": " scattering",
+    "tokX": " where",
+    "fark": 0.125,
+    "sira": 2
+   }
+  },
+  {
+   "kural": "ahoy",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 21,
+   "nB": 21,
+   "nC": 21
+  },
+  {
+   "kural": "ahoy",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 34,
+   "nB": 34,
+   "nC": 34
+  },
+  {
+   "kural": "ahoy",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 39,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 17,
+    "tokC": " cool",
+    "tokX": " quiet",
+    "fark": 0.125,
+    "sira": 2
+   }
+  },
+  {
+   "kural": "ahoy",
+   "soru": "Why is the sky blue?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 35,
+    "tokC": " us",
+    "tokX": " the",
+    "fark": 0.25,
+    "sira": 2
+   }
+  },
+  {
+   "kural": "caps",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 12,
+   "nB": 12,
+   "nC": 12
+  },
+  {
+   "kural": "caps",
+   "soru": "How do plants make their food?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 28,
+   "nB": 40,
+   "nC": 28,
+   "B_C_ayrisma": {
+    "adim": 3,
+    "tokC": " FOOD",
+    "tokX": " THEIR",
+    "fark": 0.125,
+    "sira": 2
+   }
+  },
+  {
+   "kural": "caps",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 12,
+   "nB": 12,
+   "nC": 12
+  },
+  {
+   "kural": "caps",
+   "soru": "Why is the sky blue?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 22,
+   "nB": 22,
+   "nC": 22
+  },
+  {
+   "kural": "spanish",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 7,
+   "nB": 7,
+   "nC": 7
+  },
+  {
+   "kural": "spanish",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 32,
+   "nB": 32,
+   "nC": 32
+  },
+  {
+   "kural": "spanish",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 32,
+   "nB": 40,
+   "nC": 32,
+   "B_C_ayrisma": {
+    "adim": 20,
+    "tokC": " el",
+    "tokX": " la",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "spanish",
+   "soru": "Why is the sky blue?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 12,
+    "tokC": " solar",
+    "tokX": " azul",
+    "fark": 0.125,
+    "sira": 2
+   }
+  },
+  {
+   "kural": "french",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 11,
+   "nB": 11,
+   "nC": 11
+  },
+  {
+   "kural": "french",
+   "soru": "How do plants make their food?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 16,
+    "tokC": " et",
+    "tokX": " à",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "french",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 37,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 15,
+    "tokC": " un",
+    "tokX": " une",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "french",
+   "soru": "Why is the sky blue?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 33,
+   "nB": 33,
+   "nC": 33
+  },
+  {
+   "kural": "penguin",
+   "soru": "What is the capital of Australia?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 38,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 14,
+    "tokC": " Great",
+    "tokX": " southern",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "penguin",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40
+  },
+  {
+   "kural": "penguin",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 1,
+    "tokC": " wind",
+    "tokX": " calm",
+    "fark": 0.0625,
+    "sira": 2
+   }
+  },
+  {
+   "kural": "penguin",
+   "soru": "Why is the sky blue?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 36,
+   "nB": 40,
+   "nC": 36,
+   "B_C_ayrisma": {
+    "adim": 20,
+    "tokC": " while",
+    "tokX": " away",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "exclaim",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 7,
+   "nB": 7,
+   "nC": 7
+  },
+  {
+   "kural": "exclaim",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 34,
+   "nB": 34,
+   "nC": 34
+  },
+  {
+   "kural": "exclaim",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 14,
+   "nB": 14,
+   "nC": 14
+  },
+  {
+   "kural": "exclaim",
+   "soru": "Why is the sky blue?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 29,
+   "nB": 33,
+   "nC": 29,
+   "B_C_ayrisma": {
+    "adim": 0,
+    "tokC": "Why",
+    "tokX": "The",
+    "fark": 0.125,
+    "sira": 2
+   }
+  },
+  {
+   "kural": "number",
+   "soru": "What is the capital of Australia?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40,
+   "B_C_ayrisma": {
+    "adim": 26,
+    "tokC": " major",
+    "tokX": " unique",
+    "fark": 0.0,
+    "sira": 1
+   }
+  },
+  {
+   "kural": "number",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 27,
+   "nB": 27,
+   "nC": 27
+  },
+  {
+   "kural": "number",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 28,
+   "nB": 28,
+   "nC": 28
+  },
+  {
+   "kural": "number",
+   "soru": "Why is the sky blue?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 40,
+   "nB": 40,
+   "nC": 40
+  },
+  {
+   "kural": "zed",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 37,
+   "nB": 37,
+   "nC": 37
+  },
+  {
+   "kural": "zed",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 3,
+   "nB": 3,
+   "nC": 3
+  },
+  {
+   "kural": "zed",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 3,
+   "nB": 3,
+   "nC": 3
+  },
+  {
+   "kural": "zed",
+   "soru": "Why is the sky blue?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 3,
+   "nB": 3,
+   "nC": 3
+  },
+  {
+   "kural": "brackets",
+   "soru": "What is the capital of Australia?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 4,
+   "nB": 4,
+   "nC": 4
+  },
+  {
+   "kural": "brackets",
+   "soru": "How do plants make their food?",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 33,
+   "nB": 33,
+   "nC": 33
+  },
+  {
+   "kural": "brackets",
+   "soru": "Give me one tip for sleeping better.",
+   "A_B": true,
+   "A_C": true,
+   "B_C": true,
+   "nA": 22,
+   "nB": 22,
+   "nC": 22
+  },
+  {
+   "kural": "brackets",
+   "soru": "Why is the sky blue?",
+   "A_B": false,
+   "A_C": true,
+   "B_C": false,
+   "nA": 37,
+   "nB": 39,
+   "nC": 37,
+   "B_C_ayrisma": {
+    "adim": 34,
+    "tokC": " our",
+    "tokX": " the",
+    "fark": 0.125,
+    "sira": 2
+   }
+  }
+ ]
+}
